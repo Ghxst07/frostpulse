@@ -101,7 +101,7 @@ def lambda_handler(event, context):
             "bp_dia": Decimal(str(body["bp_dia"])),
             "sleep_hours": Decimal(str(body["sleep_hours"])),
         }
-    except (KeyError, ValueError, TypeError):
+    except (KeyError, ValueError, TypeError, ArithmeticError):
         return {"statusCode": 400, "body": json.dumps({"error": "bad request"})}
 
     table.put_item(Item=item)
