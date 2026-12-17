@@ -36,7 +36,7 @@ scores_table = dynamodb.Table(
     os.getenv("SCORES_TABLE", "winter-scores")
 )
 
-LOCATION = os.getenv("LOCATION", "Lucknow")
+LOCATION = os.getenv("LOCATION", "lucknow")
 
 MODEL_ID = os.getenv("BEDROCK_MODEL_ID")
 SNS_TOPIC_ARN = os.getenv("SNS_TOPIC_ARN")
