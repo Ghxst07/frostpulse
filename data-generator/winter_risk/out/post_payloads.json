@@ -1,0 +1,1622 @@
+[
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-01T07:00:00",
+  "resting_hr": 60.2,
+  "hrv": 64.6,
+  "bp_sys": 110,
+  "bp_dia": 71,
+  "sleep_hours": 6.7
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-02T07:00:00",
+  "resting_hr": 62.5,
+  "hrv": 68.3,
+  "bp_sys": 112,
+  "bp_dia": 74,
+  "sleep_hours": 8.1
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-03T07:00:00",
+  "resting_hr": 60.8,
+  "hrv": 78.2,
+  "bp_sys": 109,
+  "bp_dia": 74,
+  "sleep_hours": 7.7
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-04T07:00:00",
+  "resting_hr": 61.5,
+  "hrv": 76.2,
+  "bp_sys": 113,
+  "bp_dia": 66,
+  "sleep_hours": 7.2
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-05T07:00:00",
+  "resting_hr": 59.7,
+  "hrv": 75.3,
+  "bp_sys": 114,
+  "bp_dia": 70,
+  "sleep_hours": 8.8
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-06T07:00:00",
+  "resting_hr": 61.4,
+  "hrv": 61.0,
+  "bp_sys": 123,
+  "bp_dia": 72,
+  "sleep_hours": 5.7
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-07T07:00:00",
+  "resting_hr": 59.1,
+  "hrv": 56.1,
+  "bp_sys": 112,
+  "bp_dia": 73,
+  "sleep_hours": 6.9
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-08T07:00:00",
+  "resting_hr": 65.2,
+  "hrv": 62.0,
+  "bp_sys": 118,
+  "bp_dia": 71,
+  "sleep_hours": 5.1
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-09T07:00:00",
+  "resting_hr": 61.4,
+  "hrv": 77.8,
+  "bp_sys": 113,
+  "bp_dia": 70,
+  "sleep_hours": 7.9
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-10T07:00:00",
+  "resting_hr": 63.2,
+  "hrv": 70.6,
+  "bp_sys": 113,
+  "bp_dia": 71,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-11T07:00:00",
+  "resting_hr": 62.2,
+  "hrv": 73.8,
+  "bp_sys": 107,
+  "bp_dia": 75,
+  "sleep_hours": 8.0
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-12T07:00:00",
+  "resting_hr": 60.4,
+  "hrv": 76.5,
+  "bp_sys": 109,
+  "bp_dia": 74,
+  "sleep_hours": 7.6
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-13T07:00:00",
+  "resting_hr": 60.7,
+  "hrv": 77.1,
+  "bp_sys": 114,
+  "bp_dia": 73,
+  "sleep_hours": 8.0
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-14T07:00:00",
+  "resting_hr": 59.9,
+  "hrv": 79.9,
+  "bp_sys": 113,
+  "bp_dia": 77,
+  "sleep_hours": 8.5
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-15T07:00:00",
+  "resting_hr": 61.4,
+  "hrv": 67.1,
+  "bp_sys": 113,
+  "bp_dia": 73,
+  "sleep_hours": 7.2
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-16T07:00:00",
+  "resting_hr": 60.5,
+  "hrv": 81.0,
+  "bp_sys": 112,
+  "bp_dia": 71,
+  "sleep_hours": 7.7
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-17T07:00:00",
+  "resting_hr": 60.6,
+  "hrv": 63.5,
+  "bp_sys": 117,
+  "bp_dia": 67,
+  "sleep_hours": 7.3
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-18T07:00:00",
+  "resting_hr": 58.6,
+  "hrv": 73.1,
+  "bp_sys": 114,
+  "bp_dia": 74,
+  "sleep_hours": 7.7
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-19T07:00:00",
+  "resting_hr": 59.2,
+  "hrv": 72.7,
+  "bp_sys": 106,
+  "bp_dia": 76,
+  "sleep_hours": 6.9
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-20T07:00:00",
+  "resting_hr": 63.6,
+  "hrv": 77.0,
+  "bp_sys": 107,
+  "bp_dia": 76,
+  "sleep_hours": 7.3
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-21T07:00:00",
+  "resting_hr": 60.9,
+  "hrv": 89.2,
+  "bp_sys": 103,
+  "bp_dia": 76,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-22T07:00:00",
+  "resting_hr": 59.5,
+  "hrv": 88.7,
+  "bp_sys": 97,
+  "bp_dia": 74,
+  "sleep_hours": 8.1
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-23T07:00:00",
+  "resting_hr": 61.1,
+  "hrv": 67.5,
+  "bp_sys": 104,
+  "bp_dia": 73,
+  "sleep_hours": 8.3
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-24T07:00:00",
+  "resting_hr": 66.6,
+  "hrv": 49.5,
+  "bp_sys": 117,
+  "bp_dia": 74,
+  "sleep_hours": 5.0
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-25T07:00:00",
+  "resting_hr": 61.0,
+  "hrv": 65.6,
+  "bp_sys": 115,
+  "bp_dia": 72,
+  "sleep_hours": 7.1
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-26T07:00:00",
+  "resting_hr": 60.9,
+  "hrv": 60.1,
+  "bp_sys": 109,
+  "bp_dia": 72,
+  "sleep_hours": 8.0
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-27T07:00:00",
+  "resting_hr": 60.7,
+  "hrv": 62.8,
+  "bp_sys": 109,
+  "bp_dia": 77,
+  "sleep_hours": 6.4
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-28T07:00:00",
+  "resting_hr": 57.9,
+  "hrv": 72.6,
+  "bp_sys": 115,
+  "bp_dia": 76,
+  "sleep_hours": 7.3
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-29T07:00:00",
+  "resting_hr": 62.9,
+  "hrv": 54.2,
+  "bp_sys": 116,
+  "bp_dia": 74,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-11-30T07:00:00",
+  "resting_hr": 65.4,
+  "hrv": 41.6,
+  "bp_sys": 118,
+  "bp_dia": 74,
+  "sleep_hours": 5.0
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-01T07:00:00",
+  "resting_hr": 61.7,
+  "hrv": 61.9,
+  "bp_sys": 113,
+  "bp_dia": 70,
+  "sleep_hours": 8.0
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-02T07:00:00",
+  "resting_hr": 61.1,
+  "hrv": 63.0,
+  "bp_sys": 114,
+  "bp_dia": 76,
+  "sleep_hours": 7.4
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-03T07:00:00",
+  "resting_hr": 62.4,
+  "hrv": 63.9,
+  "bp_sys": 116,
+  "bp_dia": 76,
+  "sleep_hours": 7.4
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-04T07:00:00",
+  "resting_hr": 60.9,
+  "hrv": 66.6,
+  "bp_sys": 116,
+  "bp_dia": 74,
+  "sleep_hours": 7.4
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-05T07:00:00",
+  "resting_hr": 61.0,
+  "hrv": 61.3,
+  "bp_sys": 115,
+  "bp_dia": 72,
+  "sleep_hours": 8.5
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-06T07:00:00",
+  "resting_hr": 59.4,
+  "hrv": 54.9,
+  "bp_sys": 110,
+  "bp_dia": 69,
+  "sleep_hours": 7.3
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-07T07:00:00",
+  "resting_hr": 58.9,
+  "hrv": 60.2,
+  "bp_sys": 114,
+  "bp_dia": 71,
+  "sleep_hours": 7.4
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-08T07:00:00",
+  "resting_hr": 63.2,
+  "hrv": 57.8,
+  "bp_sys": 111,
+  "bp_dia": 74,
+  "sleep_hours": 7.8
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-09T07:00:00",
+  "resting_hr": 61.1,
+  "hrv": 53.6,
+  "bp_sys": 116,
+  "bp_dia": 72,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-10T07:00:00",
+  "resting_hr": 62.1,
+  "hrv": 64.6,
+  "bp_sys": 110,
+  "bp_dia": 72,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-11T07:00:00",
+  "resting_hr": 62.6,
+  "hrv": 63.4,
+  "bp_sys": 112,
+  "bp_dia": 72,
+  "sleep_hours": 6.9
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-12T07:00:00",
+  "resting_hr": 60.9,
+  "hrv": 70.3,
+  "bp_sys": 112,
+  "bp_dia": 72,
+  "sleep_hours": 7.6
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-13T07:00:00",
+  "resting_hr": 60.4,
+  "hrv": 61.7,
+  "bp_sys": 108,
+  "bp_dia": 68,
+  "sleep_hours": 7.3
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-14T07:00:00",
+  "resting_hr": 62.4,
+  "hrv": 60.4,
+  "bp_sys": 117,
+  "bp_dia": 70,
+  "sleep_hours": 8.3
+ },
+ {
+  "user_id": "riya_25",
+  "timestamp": "2026-12-15T07:00:00",
+  "resting_hr": 61.7,
+  "hrv": 57.1,
+  "bp_sys": 120,
+  "bp_dia": 69,
+  "sleep_hours": 8.0
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-01T07:00:00",
+  "resting_hr": 74.9,
+  "hrv": 23.8,
+  "bp_sys": 148,
+  "bp_dia": 98,
+  "sleep_hours": 6.4
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-02T07:00:00",
+  "resting_hr": 71.1,
+  "hrv": 23.8,
+  "bp_sys": 151,
+  "bp_dia": 91,
+  "sleep_hours": 6.0
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-03T07:00:00",
+  "resting_hr": 78.8,
+  "hrv": 22.0,
+  "bp_sys": 158,
+  "bp_dia": 93,
+  "sleep_hours": 5.8
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-04T07:00:00",
+  "resting_hr": 77.5,
+  "hrv": 23.9,
+  "bp_sys": 155,
+  "bp_dia": 90,
+  "sleep_hours": 8.0
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-05T07:00:00",
+  "resting_hr": 76.4,
+  "hrv": 23.0,
+  "bp_sys": 161,
+  "bp_dia": 96,
+  "sleep_hours": 6.1
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-06T07:00:00",
+  "resting_hr": 79.7,
+  "hrv": 25.9,
+  "bp_sys": 158,
+  "bp_dia": 97,
+  "sleep_hours": 5.9
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-07T07:00:00",
+  "resting_hr": 78.2,
+  "hrv": 26.3,
+  "bp_sys": 149,
+  "bp_dia": 92,
+  "sleep_hours": 4.8
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-08T07:00:00",
+  "resting_hr": 75.5,
+  "hrv": 24.5,
+  "bp_sys": 140,
+  "bp_dia": 90,
+  "sleep_hours": 6.9
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-09T07:00:00",
+  "resting_hr": 79.7,
+  "hrv": 24.4,
+  "bp_sys": 155,
+  "bp_dia": 94,
+  "sleep_hours": 6.8
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-10T07:00:00",
+  "resting_hr": 79.3,
+  "hrv": 17.6,
+  "bp_sys": 158,
+  "bp_dia": 92,
+  "sleep_hours": 7.0
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-11T07:00:00",
+  "resting_hr": 77.5,
+  "hrv": 21.6,
+  "bp_sys": 168,
+  "bp_dia": 89,
+  "sleep_hours": 5.7
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-12T07:00:00",
+  "resting_hr": 77.9,
+  "hrv": 31.3,
+  "bp_sys": 169,
+  "bp_dia": 90,
+  "sleep_hours": 7.7
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-13T07:00:00",
+  "resting_hr": 79.1,
+  "hrv": 31.6,
+  "bp_sys": 156,
+  "bp_dia": 96,
+  "sleep_hours": 5.6
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-14T07:00:00",
+  "resting_hr": 80.5,
+  "hrv": 27.8,
+  "bp_sys": 161,
+  "bp_dia": 90,
+  "sleep_hours": 5.6
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-15T07:00:00",
+  "resting_hr": 78.4,
+  "hrv": 21.4,
+  "bp_sys": 163,
+  "bp_dia": 88,
+  "sleep_hours": 6.4
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-16T07:00:00",
+  "resting_hr": 76.4,
+  "hrv": 24.5,
+  "bp_sys": 161,
+  "bp_dia": 92,
+  "sleep_hours": 6.3
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-17T07:00:00",
+  "resting_hr": 77.0,
+  "hrv": 37.1,
+  "bp_sys": 146,
+  "bp_dia": 89,
+  "sleep_hours": 7.1
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-18T07:00:00",
+  "resting_hr": 80.7,
+  "hrv": 25.4,
+  "bp_sys": 151,
+  "bp_dia": 88,
+  "sleep_hours": 3.0
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-19T07:00:00",
+  "resting_hr": 77.4,
+  "hrv": 28.5,
+  "bp_sys": 145,
+  "bp_dia": 92,
+  "sleep_hours": 6.7
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-20T07:00:00",
+  "resting_hr": 74.3,
+  "hrv": 31.2,
+  "bp_sys": 157,
+  "bp_dia": 90,
+  "sleep_hours": 7.8
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-21T07:00:00",
+  "resting_hr": 74.4,
+  "hrv": 37.1,
+  "bp_sys": 152,
+  "bp_dia": 87,
+  "sleep_hours": 7.2
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-22T07:00:00",
+  "resting_hr": 78.0,
+  "hrv": 28.0,
+  "bp_sys": 153,
+  "bp_dia": 89,
+  "sleep_hours": 6.0
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-23T07:00:00",
+  "resting_hr": 78.2,
+  "hrv": 32.7,
+  "bp_sys": 146,
+  "bp_dia": 97,
+  "sleep_hours": 5.2
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-24T07:00:00",
+  "resting_hr": 80.3,
+  "hrv": 25.0,
+  "bp_sys": 151,
+  "bp_dia": 95,
+  "sleep_hours": 6.3
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-25T07:00:00",
+  "resting_hr": 80.8,
+  "hrv": 27.1,
+  "bp_sys": 149,
+  "bp_dia": 103,
+  "sleep_hours": 5.5
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-26T07:00:00",
+  "resting_hr": 80.7,
+  "hrv": 23.9,
+  "bp_sys": 147,
+  "bp_dia": 101,
+  "sleep_hours": 5.8
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-27T07:00:00",
+  "resting_hr": 78.6,
+  "hrv": 28.4,
+  "bp_sys": 148,
+  "bp_dia": 93,
+  "sleep_hours": 6.6
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-28T07:00:00",
+  "resting_hr": 80.5,
+  "hrv": 20.2,
+  "bp_sys": 158,
+  "bp_dia": 100,
+  "sleep_hours": 6.1
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-29T07:00:00",
+  "resting_hr": 88.0,
+  "hrv": 16.1,
+  "bp_sys": 176,
+  "bp_dia": 106,
+  "sleep_hours": 7.2
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-11-30T07:00:00",
+  "resting_hr": 86.9,
+  "hrv": 15.6,
+  "bp_sys": 172,
+  "bp_dia": 107,
+  "sleep_hours": 4.8
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-01T07:00:00",
+  "resting_hr": 80.1,
+  "hrv": 22.6,
+  "bp_sys": 151,
+  "bp_dia": 93,
+  "sleep_hours": 5.4
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-02T07:00:00",
+  "resting_hr": 78.8,
+  "hrv": 21.2,
+  "bp_sys": 147,
+  "bp_dia": 89,
+  "sleep_hours": 8.6
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-03T07:00:00",
+  "resting_hr": 85.2,
+  "hrv": 16.1,
+  "bp_sys": 146,
+  "bp_dia": 94,
+  "sleep_hours": 7.2
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-04T07:00:00",
+  "resting_hr": 85.6,
+  "hrv": 19.2,
+  "bp_sys": 153,
+  "bp_dia": 92,
+  "sleep_hours": 6.7
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-05T07:00:00",
+  "resting_hr": 80.9,
+  "hrv": 26.4,
+  "bp_sys": 150,
+  "bp_dia": 95,
+  "sleep_hours": 7.0
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-06T07:00:00",
+  "resting_hr": 77.6,
+  "hrv": 24.6,
+  "bp_sys": 147,
+  "bp_dia": 96,
+  "sleep_hours": 5.3
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-07T07:00:00",
+  "resting_hr": 81.6,
+  "hrv": 19.2,
+  "bp_sys": 172,
+  "bp_dia": 95,
+  "sleep_hours": 5.4
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-08T07:00:00",
+  "resting_hr": 80.1,
+  "hrv": 22.3,
+  "bp_sys": 157,
+  "bp_dia": 94,
+  "sleep_hours": 7.1
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-09T07:00:00",
+  "resting_hr": 74.2,
+  "hrv": 28.9,
+  "bp_sys": 160,
+  "bp_dia": 83,
+  "sleep_hours": 4.7
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-10T07:00:00",
+  "resting_hr": 75.4,
+  "hrv": 25.2,
+  "bp_sys": 157,
+  "bp_dia": 89,
+  "sleep_hours": 6.8
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-11T07:00:00",
+  "resting_hr": 81.7,
+  "hrv": 20.1,
+  "bp_sys": 157,
+  "bp_dia": 92,
+  "sleep_hours": 4.6
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-12T07:00:00",
+  "resting_hr": 80.6,
+  "hrv": 26.2,
+  "bp_sys": 151,
+  "bp_dia": 90,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-13T07:00:00",
+  "resting_hr": 75.5,
+  "hrv": 26.0,
+  "bp_sys": 152,
+  "bp_dia": 86,
+  "sleep_hours": 6.8
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-14T07:00:00",
+  "resting_hr": 75.0,
+  "hrv": 27.7,
+  "bp_sys": 156,
+  "bp_dia": 90,
+  "sleep_hours": 6.2
+ },
+ {
+  "user_id": "suresh_60",
+  "timestamp": "2026-12-15T07:00:00",
+  "resting_hr": 71.3,
+  "hrv": 21.2,
+  "bp_sys": 140,
+  "bp_dia": 89,
+  "sleep_hours": 6.7
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-01T07:00:00",
+  "resting_hr": 79.2,
+  "hrv": 32.9,
+  "bp_sys": 128,
+  "bp_dia": 79,
+  "sleep_hours": 4.8
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-02T07:00:00",
+  "resting_hr": 80.2,
+  "hrv": 27.5,
+  "bp_sys": 128,
+  "bp_dia": 80,
+  "sleep_hours": 7.1
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-03T07:00:00",
+  "resting_hr": 80.7,
+  "hrv": 32.1,
+  "bp_sys": 131,
+  "bp_dia": 86,
+  "sleep_hours": 5.8
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-04T07:00:00",
+  "resting_hr": 84.3,
+  "hrv": 30.0,
+  "bp_sys": 135,
+  "bp_dia": 91,
+  "sleep_hours": 4.4
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-05T07:00:00",
+  "resting_hr": 82.9,
+  "hrv": 28.2,
+  "bp_sys": 131,
+  "bp_dia": 84,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-06T07:00:00",
+  "resting_hr": 79.3,
+  "hrv": 30.0,
+  "bp_sys": 133,
+  "bp_dia": 84,
+  "sleep_hours": 5.8
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-07T07:00:00",
+  "resting_hr": 79.3,
+  "hrv": 29.3,
+  "bp_sys": 140,
+  "bp_dia": 84,
+  "sleep_hours": 6.1
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-08T07:00:00",
+  "resting_hr": 78.1,
+  "hrv": 31.3,
+  "bp_sys": 138,
+  "bp_dia": 84,
+  "sleep_hours": 4.5
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-09T07:00:00",
+  "resting_hr": 79.1,
+  "hrv": 27.3,
+  "bp_sys": 135,
+  "bp_dia": 90,
+  "sleep_hours": 7.4
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-10T07:00:00",
+  "resting_hr": 80.0,
+  "hrv": 27.0,
+  "bp_sys": 133,
+  "bp_dia": 85,
+  "sleep_hours": 6.0
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-11T07:00:00",
+  "resting_hr": 81.5,
+  "hrv": 24.8,
+  "bp_sys": 131,
+  "bp_dia": 82,
+  "sleep_hours": 6.2
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-12T07:00:00",
+  "resting_hr": 83.6,
+  "hrv": 22.1,
+  "bp_sys": 140,
+  "bp_dia": 85,
+  "sleep_hours": 7.1
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-13T07:00:00",
+  "resting_hr": 81.9,
+  "hrv": 19.7,
+  "bp_sys": 141,
+  "bp_dia": 83,
+  "sleep_hours": 6.8
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-14T07:00:00",
+  "resting_hr": 83.6,
+  "hrv": 21.7,
+  "bp_sys": 137,
+  "bp_dia": 86,
+  "sleep_hours": 5.6
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-15T07:00:00",
+  "resting_hr": 78.8,
+  "hrv": 23.5,
+  "bp_sys": 142,
+  "bp_dia": 93,
+  "sleep_hours": 4.6
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-16T07:00:00",
+  "resting_hr": 75.0,
+  "hrv": 32.4,
+  "bp_sys": 132,
+  "bp_dia": 93,
+  "sleep_hours": 5.6
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-17T07:00:00",
+  "resting_hr": 74.7,
+  "hrv": 35.1,
+  "bp_sys": 143,
+  "bp_dia": 87,
+  "sleep_hours": 6.6
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-18T07:00:00",
+  "resting_hr": 78.4,
+  "hrv": 29.2,
+  "bp_sys": 132,
+  "bp_dia": 90,
+  "sleep_hours": 6.8
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-19T07:00:00",
+  "resting_hr": 78.7,
+  "hrv": 25.7,
+  "bp_sys": 133,
+  "bp_dia": 84,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-20T07:00:00",
+  "resting_hr": 81.1,
+  "hrv": 21.6,
+  "bp_sys": 131,
+  "bp_dia": 91,
+  "sleep_hours": 4.4
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-21T07:00:00",
+  "resting_hr": 81.4,
+  "hrv": 23.1,
+  "bp_sys": 138,
+  "bp_dia": 85,
+  "sleep_hours": 6.4
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-22T07:00:00",
+  "resting_hr": 82.7,
+  "hrv": 23.6,
+  "bp_sys": 129,
+  "bp_dia": 86,
+  "sleep_hours": 5.8
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-23T07:00:00",
+  "resting_hr": 76.9,
+  "hrv": 27.1,
+  "bp_sys": 122,
+  "bp_dia": 83,
+  "sleep_hours": 4.3
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-24T07:00:00",
+  "resting_hr": 82.2,
+  "hrv": 28.8,
+  "bp_sys": 123,
+  "bp_dia": 87,
+  "sleep_hours": 3.7
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-25T07:00:00",
+  "resting_hr": 85.3,
+  "hrv": 31.5,
+  "bp_sys": 129,
+  "bp_dia": 89,
+  "sleep_hours": 6.7
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-26T07:00:00",
+  "resting_hr": 79.2,
+  "hrv": 37.5,
+  "bp_sys": 138,
+  "bp_dia": 89,
+  "sleep_hours": 5.9
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-27T07:00:00",
+  "resting_hr": 77.8,
+  "hrv": 27.4,
+  "bp_sys": 136,
+  "bp_dia": 85,
+  "sleep_hours": 5.7
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-28T07:00:00",
+  "resting_hr": 77.1,
+  "hrv": 25.1,
+  "bp_sys": 139,
+  "bp_dia": 84,
+  "sleep_hours": 5.7
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-29T07:00:00",
+  "resting_hr": 80.8,
+  "hrv": 21.7,
+  "bp_sys": 135,
+  "bp_dia": 88,
+  "sleep_hours": 6.4
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-11-30T07:00:00",
+  "resting_hr": 79.1,
+  "hrv": 26.8,
+  "bp_sys": 149,
+  "bp_dia": 85,
+  "sleep_hours": 6.0
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-01T07:00:00",
+  "resting_hr": 89.0,
+  "hrv": 17.9,
+  "bp_sys": 147,
+  "bp_dia": 89,
+  "sleep_hours": 6.9
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-02T07:00:00",
+  "resting_hr": 85.6,
+  "hrv": 16.6,
+  "bp_sys": 148,
+  "bp_dia": 91,
+  "sleep_hours": 6.5
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-03T07:00:00",
+  "resting_hr": 79.2,
+  "hrv": 22.7,
+  "bp_sys": 135,
+  "bp_dia": 85,
+  "sleep_hours": 7.0
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-04T07:00:00",
+  "resting_hr": 80.1,
+  "hrv": 22.9,
+  "bp_sys": 141,
+  "bp_dia": 90,
+  "sleep_hours": 3.7
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-05T07:00:00",
+  "resting_hr": 79.8,
+  "hrv": 37.7,
+  "bp_sys": 128,
+  "bp_dia": 87,
+  "sleep_hours": 6.0
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-06T07:00:00",
+  "resting_hr": 82.0,
+  "hrv": 31.9,
+  "bp_sys": 135,
+  "bp_dia": 87,
+  "sleep_hours": 6.3
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-07T07:00:00",
+  "resting_hr": 78.8,
+  "hrv": 33.3,
+  "bp_sys": 137,
+  "bp_dia": 86,
+  "sleep_hours": 6.3
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-08T07:00:00",
+  "resting_hr": 77.7,
+  "hrv": 31.9,
+  "bp_sys": 142,
+  "bp_dia": 87,
+  "sleep_hours": 5.7
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-09T07:00:00",
+  "resting_hr": 76.8,
+  "hrv": 24.9,
+  "bp_sys": 135,
+  "bp_dia": 85,
+  "sleep_hours": 7.0
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-10T07:00:00",
+  "resting_hr": 78.1,
+  "hrv": 25.1,
+  "bp_sys": 134,
+  "bp_dia": 84,
+  "sleep_hours": 5.0
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-11T07:00:00",
+  "resting_hr": 75.4,
+  "hrv": 31.8,
+  "bp_sys": 124,
+  "bp_dia": 84,
+  "sleep_hours": 6.7
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-12T07:00:00",
+  "resting_hr": 75.5,
+  "hrv": 33.5,
+  "bp_sys": 140,
+  "bp_dia": 93,
+  "sleep_hours": 6.6
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-13T07:00:00",
+  "resting_hr": 73.3,
+  "hrv": 33.7,
+  "bp_sys": 133,
+  "bp_dia": 89,
+  "sleep_hours": 6.2
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-14T07:00:00",
+  "resting_hr": 78.6,
+  "hrv": 33.0,
+  "bp_sys": 141,
+  "bp_dia": 87,
+  "sleep_hours": 6.6
+ },
+ {
+  "user_id": "anil_45",
+  "timestamp": "2026-12-15T07:00:00",
+  "resting_hr": 80.9,
+  "hrv": 27.4,
+  "bp_sys": 143,
+  "bp_dia": 87,
+  "sleep_hours": 4.8
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-01T07:00:00",
+  "resting_hr": 62.5,
+  "hrv": 55.9,
+  "bp_sys": 142,
+  "bp_dia": 86,
+  "sleep_hours": 6.5
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-02T07:00:00",
+  "resting_hr": 64.8,
+  "hrv": 56.4,
+  "bp_sys": 124,
+  "bp_dia": 79,
+  "sleep_hours": 6.9
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-03T07:00:00",
+  "resting_hr": 63.7,
+  "hrv": 42.4,
+  "bp_sys": 124,
+  "bp_dia": 80,
+  "sleep_hours": 7.2
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-04T07:00:00",
+  "resting_hr": 66.9,
+  "hrv": 33.8,
+  "bp_sys": 126,
+  "bp_dia": 82,
+  "sleep_hours": 8.7
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-05T07:00:00",
+  "resting_hr": 64.8,
+  "hrv": 31.9,
+  "bp_sys": 129,
+  "bp_dia": 80,
+  "sleep_hours": 7.1
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-06T07:00:00",
+  "resting_hr": 65.2,
+  "hrv": 36.9,
+  "bp_sys": 133,
+  "bp_dia": 82,
+  "sleep_hours": 7.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-07T07:00:00",
+  "resting_hr": 66.0,
+  "hrv": 47.1,
+  "bp_sys": 126,
+  "bp_dia": 81,
+  "sleep_hours": 7.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-08T07:00:00",
+  "resting_hr": 65.5,
+  "hrv": 59.0,
+  "bp_sys": 121,
+  "bp_dia": 85,
+  "sleep_hours": 6.8
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-09T07:00:00",
+  "resting_hr": 64.8,
+  "hrv": 46.4,
+  "bp_sys": 125,
+  "bp_dia": 88,
+  "sleep_hours": 6.9
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-10T07:00:00",
+  "resting_hr": 64.8,
+  "hrv": 39.9,
+  "bp_sys": 119,
+  "bp_dia": 82,
+  "sleep_hours": 6.8
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-11T07:00:00",
+  "resting_hr": 70.2,
+  "hrv": 41.4,
+  "bp_sys": 131,
+  "bp_dia": 78,
+  "sleep_hours": 5.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-12T07:00:00",
+  "resting_hr": 67.2,
+  "hrv": 44.1,
+  "bp_sys": 123,
+  "bp_dia": 81,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-13T07:00:00",
+  "resting_hr": 67.4,
+  "hrv": 50.4,
+  "bp_sys": 116,
+  "bp_dia": 84,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-14T07:00:00",
+  "resting_hr": 67.7,
+  "hrv": 53.8,
+  "bp_sys": 118,
+  "bp_dia": 84,
+  "sleep_hours": 7.3
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-15T07:00:00",
+  "resting_hr": 64.2,
+  "hrv": 44.8,
+  "bp_sys": 125,
+  "bp_dia": 80,
+  "sleep_hours": 6.5
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-16T07:00:00",
+  "resting_hr": 67.3,
+  "hrv": 41.1,
+  "bp_sys": 123,
+  "bp_dia": 81,
+  "sleep_hours": 5.8
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-17T07:00:00",
+  "resting_hr": 68.5,
+  "hrv": 31.1,
+  "bp_sys": 125,
+  "bp_dia": 79,
+  "sleep_hours": 4.1
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-18T07:00:00",
+  "resting_hr": 68.7,
+  "hrv": 46.2,
+  "bp_sys": 123,
+  "bp_dia": 82,
+  "sleep_hours": 6.5
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-19T07:00:00",
+  "resting_hr": 69.9,
+  "hrv": 48.1,
+  "bp_sys": 117,
+  "bp_dia": 79,
+  "sleep_hours": 7.3
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-20T07:00:00",
+  "resting_hr": 68.2,
+  "hrv": 38.6,
+  "bp_sys": 124,
+  "bp_dia": 75,
+  "sleep_hours": 7.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-21T07:00:00",
+  "resting_hr": 67.5,
+  "hrv": 37.6,
+  "bp_sys": 127,
+  "bp_dia": 78,
+  "sleep_hours": 6.2
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-22T07:00:00",
+  "resting_hr": 68.3,
+  "hrv": 42.5,
+  "bp_sys": 124,
+  "bp_dia": 86,
+  "sleep_hours": 7.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-23T07:00:00",
+  "resting_hr": 65.9,
+  "hrv": 44.1,
+  "bp_sys": 120,
+  "bp_dia": 83,
+  "sleep_hours": 7.0
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-24T07:00:00",
+  "resting_hr": 70.6,
+  "hrv": 44.7,
+  "bp_sys": 121,
+  "bp_dia": 79,
+  "sleep_hours": 6.5
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-25T07:00:00",
+  "resting_hr": 67.6,
+  "hrv": 47.4,
+  "bp_sys": 124,
+  "bp_dia": 81,
+  "sleep_hours": 7.1
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-26T07:00:00",
+  "resting_hr": 67.7,
+  "hrv": 51.4,
+  "bp_sys": 122,
+  "bp_dia": 79,
+  "sleep_hours": 6.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-27T07:00:00",
+  "resting_hr": 70.5,
+  "hrv": 44.2,
+  "bp_sys": 126,
+  "bp_dia": 80,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-28T07:00:00",
+  "resting_hr": 69.4,
+  "hrv": 34.4,
+  "bp_sys": 128,
+  "bp_dia": 82,
+  "sleep_hours": 4.7
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-29T07:00:00",
+  "resting_hr": 67.6,
+  "hrv": 44.4,
+  "bp_sys": 123,
+  "bp_dia": 76,
+  "sleep_hours": 6.8
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-11-30T07:00:00",
+  "resting_hr": 69.5,
+  "hrv": 53.2,
+  "bp_sys": 120,
+  "bp_dia": 77,
+  "sleep_hours": 7.5
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-01T07:00:00",
+  "resting_hr": 64.9,
+  "hrv": 53.8,
+  "bp_sys": 123,
+  "bp_dia": 84,
+  "sleep_hours": 7.8
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-02T07:00:00",
+  "resting_hr": 64.2,
+  "hrv": 31.1,
+  "bp_sys": 124,
+  "bp_dia": 77,
+  "sleep_hours": 7.0
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-03T07:00:00",
+  "resting_hr": 64.2,
+  "hrv": 39.7,
+  "bp_sys": 122,
+  "bp_dia": 76,
+  "sleep_hours": 6.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-04T07:00:00",
+  "resting_hr": 62.0,
+  "hrv": 37.8,
+  "bp_sys": 128,
+  "bp_dia": 81,
+  "sleep_hours": 6.3
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-05T07:00:00",
+  "resting_hr": 64.6,
+  "hrv": 45.4,
+  "bp_sys": 128,
+  "bp_dia": 84,
+  "sleep_hours": 7.1
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-06T07:00:00",
+  "resting_hr": 66.1,
+  "hrv": 45.8,
+  "bp_sys": 124,
+  "bp_dia": 80,
+  "sleep_hours": 6.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-07T07:00:00",
+  "resting_hr": 66.4,
+  "hrv": 38.8,
+  "bp_sys": 125,
+  "bp_dia": 83,
+  "sleep_hours": 4.9
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-08T07:00:00",
+  "resting_hr": 61.1,
+  "hrv": 43.0,
+  "bp_sys": 127,
+  "bp_dia": 80,
+  "sleep_hours": 7.4
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-09T07:00:00",
+  "resting_hr": 62.0,
+  "hrv": 45.0,
+  "bp_sys": 133,
+  "bp_dia": 79,
+  "sleep_hours": 6.9
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-10T07:00:00",
+  "resting_hr": 63.4,
+  "hrv": 46.9,
+  "bp_sys": 128,
+  "bp_dia": 84,
+  "sleep_hours": 6.4
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-11T07:00:00",
+  "resting_hr": 63.5,
+  "hrv": 33.2,
+  "bp_sys": 138,
+  "bp_dia": 82,
+  "sleep_hours": 7.4
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-12T07:00:00",
+  "resting_hr": 63.8,
+  "hrv": 41.9,
+  "bp_sys": 135,
+  "bp_dia": 81,
+  "sleep_hours": 5.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-13T07:00:00",
+  "resting_hr": 61.1,
+  "hrv": 45.1,
+  "bp_sys": 130,
+  "bp_dia": 82,
+  "sleep_hours": 6.6
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-14T07:00:00",
+  "resting_hr": 61.9,
+  "hrv": 41.8,
+  "bp_sys": 135,
+  "bp_dia": 81,
+  "sleep_hours": 8.1
+ },
+ {
+  "user_id": "meera_52",
+  "timestamp": "2026-12-15T07:00:00",
+  "resting_hr": 68.0,
+  "hrv": 47.8,
+  "bp_sys": 128,
+  "bp_dia": 80,
+  "sleep_hours": 6.4
+ }
+]
