@@ -65,6 +65,9 @@ def summarize(all_results, weather, real):
           + ("" if real else f"{'snap avg':>10}{'other avg':>11}"))
     for uid, res in all_results.items():
         scored = [d for d in res if d["status"] == "ok"]
+        if not scored:
+            print(f"{uid:<12} no scored days")
+            continue
         lv = [d["level"] for d in scored]
         line = (f"{uid:<12}{max(d['score'] for d in scored):>6.1f}{lv.count('High'):>6}"
                 f"{lv.count('Elevated'):>6}{lv.count('Normal'):>8}")
