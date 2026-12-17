@@ -1,0 +1,336 @@
+import { useEffect, useMemo, useState } from "react";
+import {
+  ComposedChart,
+  LineChart,
+  Line,
+  Area,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  Legend,
+  ResponsiveContainer,
+  ReferenceLine,
+  ReferenceArea,
+} from "recharts";
+import timelines from "./mock/risk_timelines.json";
+import "./App.css";
+
+
+async function getHistory(userId) {
+  const days = timelines[userId];
+  if (!days) throw new Error(`No data found for ${userId}`);
+  return days;
+
+  // --- REAL API (later) ---
+  // const res = await fetch(`${import.meta.env.VITE_API_URL}/history/${userId}`);
+  // if (!res.ok) throw new Error(`Request failed (${res.status})`);
+  // return res.json();
+}
+
+const USER_IDS = ["riya_25", "suresh_60", "anil_45", "meera_52"];
+
+const THRESHOLDS = { elevated: 3, high: 6 };
+
+const LEVELS = {
+  Normal: { color: "#2F7D5B", on: "#FFFFFF" },
+  Elevated: { color: "#E8912D", on: "#2A1600" },
+  High: { color: "#C0392B", on: "#FFFFFF" },
+  Calibrating: { color: "#6B7685", on: "#FFFFFF" },
+};
+const levelOf = (name) => LEVELS[name] ?? LEVELS.Calibrating;
+
+const nameFromId = (id) => id.split("_")[0].replace(/^./, (c) => c.toUpperCase());
+const ageFromId = (id) => id.split("_")[1];
+
+function formatDay(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+}
+
+function ScoreTooltip({ active, payload, label }) {
+  if (!active || !payload?.length) return null;
+  const row = payload[0].payload;
+  return (
+    <div className="tip">
+      <strong>{label}</strong>
+      <div>
+        {row.score == null
+          ? "Still learning your normal pattern"
+          : `${row.level}, score ${row.score.toFixed(1)}`}
+      </div>
+    </div>
+  );
+}
+
+function Factors({ factors }) {
+  if (!factors?.length) return null;
+  const sorted = [...factors].sort((a, b) => b.contribution - a.contribution);
+  const maxAbs = Math.max(...sorted.map((f) => Math.abs(f.contribution)), 0.01);
+
+  return (
+    <section className="panel">
+      <h2>What shaped today's score</h2>
+      <p className="hint">
+        Orange bars pushed the score up. Green bars mean you were calmer than usual.
+      </p>
+      <ul className="factors">
+        {sorted.map((f) => {
+          const calmer = f.contribution < 0;
+          return (
+            <li key={f.name} className={calmer ? "factor calm" : "factor"}>
+              <div className="factor-text">
+                <span className="factor-name">{f.name}</span>
+                <span className="factor-detail">{f.detail}</span>
+              </div>
+              <div className="factor-bar" aria-hidden="true">
+                <span style={{ width: `${(Math.abs(f.contribution) / maxAbs) * 100}%` }} />
+              </div>
+              <span className="factor-value">
+                {calmer ? "" : "+"}
+                {f.contribution.toFixed(1)}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* 4. The page                                                         */
+/* ------------------------------------------------------------------ */
+export default function App() {
+  const [userId, setUserId] = useState(USER_IDS[0]);
+  const [days, setDays] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoading(true);
+    setError("");
+    getHistory(userId)
+      .then((data) => !cancelled && setDays(data))
+      .catch((e) => !cancelled && setError(e.message))
+      .finally(() => !cancelled && setLoading(false));
+    return () => {
+      cancelled = true;
+    };
+  }, [userId]);
+
+  // Flatten the data for the charts. score stays null while calibrating (no crash).
+  const rows = useMemo(
+    () =>
+      days.map((d) => ({
+        label: formatDay(d.date),
+        tmean: d.env?.tmean ?? null,
+        tmin: d.env?.tmin ?? null,
+        pm25: d.env?.pm25 ?? null,
+        score: d.score ?? null,
+        level: d.level,
+      })),
+    [days]
+  );
+
+  const learningRows = rows.filter((r) => r.level === "Calibrating");
+  const latest = days[days.length - 1];
+  const isLearning = latest ? latest.level === "Calibrating" || latest.score == null : false;
+  const badge = latest ? levelOf(latest.level) : LEVELS.Calibrating;
+
+  return (
+    <div className="app">
+      <header className="top">
+        <div className="who">
+          <p className="date">{latest ? `Latest reading, ${formatDay(latest.date)}` : "Loading"}</p>
+          <h1>{nameFromId(userId)}</h1>
+          <p className="age">Age {ageFromId(userId)}</p>
+        </div>
+
+        <div
+          className="badge"
+          style={{ "--level": badge.color, "--on-level": badge.on }}
+          aria-live="polite"
+        >
+          <span className="badge-level">{latest ? latest.level : "…"}</span>
+          <span className="badge-sub">
+            {!latest
+              ? ""
+              : isLearning
+              ? `${latest.days_of_history} of ${latest.days_needed} days learned`
+              : `Score ${latest.score.toFixed(1)}`}
+          </span>
+        </div>
+      </header>
+
+      {/* ---------- Person switcher ---------- */}
+      <nav className="people" aria-label="Choose a person">
+        {USER_IDS.map((id) => (
+          <button
+            key={id}
+            type="button"
+            className={id === userId ? "person active" : "person"}
+            aria-pressed={id === userId}
+            onClick={() => setUserId(id)}
+          >
+            {nameFromId(id)}
+          </button>
+        ))}
+      </nav>
+
+      {error && (<p className="error" role="alert">Could not load the data: {error}</p>)}
+      {loading && !error && <p className="status">Loading…</p>}
+      {!loading && !error && latest && (
+        <>
+          <p className="explain">
+            {isLearning ? "Still learning your normal pattern." : latest.explanation}
+          </p>
+
+          {/* ---------- Charts ---------- */}
+          <section className="panel">
+            <h2>Weather and smog</h2>
+            <p className="hint">Temperature falls, smog rises.</p>
+            <div className="chart">
+              <ResponsiveContainer width="100%" height="100%">
+                <ComposedChart data={rows} syncId="timeline" margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
+                  <CartesianGrid stroke="#DCE3EA" vertical={false} />
+                  <XAxis dataKey="label" interval="preserveStartEnd" tick={{ fontSize: 12 }} />
+                  <YAxis
+                    yAxisId="temp"
+                    width={48}
+                    tick={{ fontSize: 12 }}
+                    unit="°"
+                    domain={["auto", "auto"]}
+                  />
+                  <YAxis
+                    yAxisId="pm"
+                    orientation="right"
+                    width={48}
+                    tick={{ fontSize: 12 }}
+                    domain={[0, "auto"]}
+                  />
+                  <Tooltip />
+                  <Legend verticalAlign="top" height={30} />
+                  <Area
+                    yAxisId="pm"
+                    dataKey="pm25"
+                    name="PM2.5 smog (µg/m³, right axis)"
+                    stroke="#8A6D4B"
+                    fill="#8A6D4B"
+                    fillOpacity={0.18}
+                    isAnimationActive={false}
+                  />
+                  <Line
+                    yAxisId="temp"
+                    dataKey="tmean"
+                    name="Average temperature (°C, left axis)"
+                    stroke="#2A6FB0"
+                    strokeWidth={2.5}
+                    dot={false}
+                    isAnimationActive={false}
+                  />
+                  <Line
+                    yAxisId="temp"
+                    dataKey="tmin"
+                    name="Overnight low (°C)"
+                    stroke="#2A6FB0"
+                    strokeDasharray="5 4"
+                    strokeWidth={1.5}
+                    dot={false}
+                    isAnimationActive={false}
+                  />
+                </ComposedChart>
+              </ResponsiveContainer>
+            </div>
+          </section>
+
+          <section className="panel">
+            <h2>Winter strain score</h2>
+            <p className="hint">
+              Above {THRESHOLDS.elevated} is elevated. Above {THRESHOLDS.high} is high.
+            </p>
+            <div className="chart">
+              <ResponsiveContainer width="100%" height="100%">
+                <LineChart data={rows} syncId="timeline" margin={{ top: 8, right: 56, left: 0, bottom: 0 }}>
+                  <CartesianGrid stroke="#DCE3EA" vertical={false} />
+
+                  {/* colored bands behind the line */}
+                  <ReferenceArea y1={0} y2={THRESHOLDS.elevated} fill={LEVELS.Normal.color} fillOpacity={0.08} ifOverflow="hidden" />
+                  <ReferenceArea y1={THRESHOLDS.elevated} y2={THRESHOLDS.high} fill={LEVELS.Elevated.color} fillOpacity={0.12} ifOverflow="hidden" />
+                  <ReferenceArea y1={THRESHOLDS.high} y2={100} fill={LEVELS.High.color} fillOpacity={0.08} ifOverflow="hidden" />
+
+                  {/* grey block while the app is still learning */}
+                  {learningRows.length > 0 && (
+                    <ReferenceArea
+                      x1={learningRows[0].label}
+                      x2={learningRows[learningRows.length - 1].label}
+                      fill={LEVELS.Calibrating.color}
+                      fillOpacity={0.14}
+                      label={{ value: "Learning", position: "insideTop", fontSize: 12, fill: "#4B5563" }}
+                    />
+                  )}
+
+                  <XAxis dataKey="label" interval={4} tick={{ fontSize: 12 }} />
+                  <YAxis
+                    width={48}
+                    tick={{ fontSize: 12 }}
+                    domain={[0, (max) => Math.max(8, Math.ceil(max))]}
+                    allowDecimals={false}
+                  />
+
+                  {/* the two required threshold lines */}
+                  <ReferenceLine
+                    y={THRESHOLDS.elevated}
+                    stroke={LEVELS.Elevated.color}
+                    strokeDasharray="6 4"
+                    strokeWidth={2}
+                    label={{ value: `Elevated ${THRESHOLDS.elevated}`, position: "right", fontSize: 12, fill: "#9A5A00" }}
+                  />
+                  <ReferenceLine
+                    y={THRESHOLDS.high}
+                    stroke={LEVELS.High.color}
+                    strokeDasharray="6 4"
+                    strokeWidth={2}
+                    label={{ value: `High ${THRESHOLDS.high}`, position: "right", fontSize: 12, fill: LEVELS.High.color }}
+                  />
+
+                  <Tooltip content={<ScoreTooltip />} />
+                  <Line
+                    dataKey="score"
+                    name="Score"
+                    stroke="#10243A"
+                    strokeWidth={2.5}
+                    connectNulls={false}
+                    isAnimationActive={false}
+                    activeDot={{ r: 6 }}
+                    dot={(p) =>
+                      p.payload.score == null ? (
+                        <g key={p.index} />
+                      ) : (
+                        <circle
+                          key={p.index}
+                          cx={p.cx}
+                          cy={p.cy}
+                          r={4}
+                          fill={levelOf(p.payload.level).color}
+                          stroke="#fff"
+                          strokeWidth={1.5}
+                        />
+                      )
+                    }
+                  />
+                </LineChart>
+              </ResponsiveContainer>
+            </div>
+          </section>
+
+          {/* ---------- Factors (hidden while calibrating) ---------- */}
+          <Factors factors={latest.factors} />
+
+          <p className="foot">This is wellness information, not medical advice.</p>
+        </>
+      )}
+    </div>
+  );
+}
