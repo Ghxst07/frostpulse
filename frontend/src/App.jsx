@@ -13,7 +13,7 @@ import {
   ReferenceLine,
   ReferenceArea,
 } from "recharts";
-import timelines from "./mock/risk_timelines.json";
+import timelines from "./mock/risk_timelines 2.json";
 import "./App.css";
 
 
