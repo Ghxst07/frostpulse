@@ -33,9 +33,9 @@ def build_bedrock_prompt(result: dict, first_name: str) -> str:
 
 
 def template_explanation(result: dict, first_name: str) -> str:
-    if result["status"] != "ok":
         return (f"{first_name}, we are still learning your normal pattern "
-                f"({result['days_of_history']} of {result['days_needed']} days so far).")
+                f"({result['days_of_history']} of {result['days_needed']} days so far). "
+                "This is wellness information, not medical advice.")
     top = _top_factors(result)
     if result["level"] == "Normal" or not top:
         return (f"{first_name}, your readings look close to your usual pattern today. "
