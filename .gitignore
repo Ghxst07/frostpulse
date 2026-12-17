@@ -159,6 +159,14 @@ ENV/
 env.bak/
 venv.bak/
 
+# Credentials and local data
+*.pem
+*.csv
+.aws/
+
+# Node.js
+node_modules/
+
 # Conda environments
 conda-meta/
 
