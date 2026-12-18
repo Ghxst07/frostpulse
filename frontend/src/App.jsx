@@ -101,18 +101,20 @@ function Factors({ factors }) {
 /* ------------------------------------------------------------------ */
 /* 4. The page                                                         */
 /* ------------------------------------------------------------------ */
+
 export default function App() {
   const [userId, setUserId] = useState(USER_IDS[0]);
   const [days, setDays] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [dayIndex, setDayIndex] = useState(0);
 
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
     setError("");
     getHistory(userId)
-      .then((data) => !cancelled && setDays(data))
+      .then((data) => {if (cancelled) return; setDays(data); setDayIndex(data.length - 1);})
       .catch((e) => !cancelled && setError(e.message))
       .finally(() => !cancelled && setLoading(false));
     return () => {
@@ -135,7 +137,7 @@ export default function App() {
   );
 
   const learningRows = rows.filter((r) => r.level === "Calibrating");
-  const latest = days[days.length - 1];
+  const latest = days[dayIndex] ?? days[days.length - 1];
   const isLearning = latest ? latest.level === "Calibrating" || latest.score == null : false;
   const badge = latest ? levelOf(latest.level) : LEVELS.Calibrating;
 
@@ -143,7 +145,7 @@ export default function App() {
     <div className="app">
       <header className="top">
         <div className="who">
-          <p className="date">{latest ? `Latest reading, ${formatDay(latest.date)}` : "Loading"}</p>
+          <p className="date">{latest? `${dayIndex === days.length - 1 ? "Today" : "Viewing"}, ${formatDay(latest.date)}`: "Loading"}</p>
           <h1>{nameFromId(userId)}</h1>
           <p className="age">Age {ageFromId(userId)}</p>
         </div>
@@ -183,9 +185,31 @@ export default function App() {
       {loading && !error && <p className="status">Loading…</p>}
       {!loading && !error && latest && (
         <>
+          <section className="panel daypicker">
+            <label htmlFor="day">
+              Pick a day: <strong>{formatDay(latest.date)}</strong> ({latest.level})
+            </label>
+            <input
+              id="day"
+              type="range"
+              min={0}
+              max={days.length - 1}
+              value={dayIndex}
+              onChange={(e) => setDayIndex(Number(e.target.value))}
+            />
+            <button type="button" className="person" onClick={() => setDayIndex(days.length - 1)}>
+              Jump to latest
+            </button>
+          </section>
+
           <p className="explain">
-            {isLearning ? "Still learning your normal pattern." : latest.explanation}
+            {isLearning
+              ? `Still learning your normal pattern (${latest.days_of_history} of ${latest.days_needed} days).`
+              : latest.explanation}
           </p>
+
+          {/* ---------- Factors (hidden while calibrating) ---------- */}
+          <Factors factors={latest.factors} level={latest.level} />
 
           {/* ---------- Charts ---------- */}
           <section className="panel">
@@ -294,7 +318,9 @@ export default function App() {
                     strokeWidth={2}
                     label={{ value: `High ${THRESHOLDS.high}`, position: "right", fontSize: 12, fill: LEVELS.High.color }}
                   />
-
+                  {rows[dayIndex] && (
+                    <ReferenceLine x={rows[dayIndex].label} stroke="#10243A" strokeWidth={2} />
+                  )}
                   <Tooltip content={<ScoreTooltip />} />
                   <Line
                     dataKey="score"
@@ -325,8 +351,7 @@ export default function App() {
             </div>
           </section>
 
-          {/* ---------- Factors (hidden while calibrating) ---------- */}
-          <Factors factors={latest.factors} />
+          
 
           <p className="foot">This is wellness information, not medical advice.</p>
         </>
