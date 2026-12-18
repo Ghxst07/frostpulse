@@ -1,4 +1,4 @@
-
+﻿
 import os
 import json
 import math
@@ -12,6 +12,7 @@ from boto3.dynamodb.conditions import Key
 from botocore.exceptions import ClientError
 
 from scorer import score_day, WINDOW
+from personas import PERSONAS
 
 from prompts import (
     SYSTEM_PROMPT,
@@ -58,6 +59,15 @@ DISCLAIMER = (
 # -----------------------------------------
 # 1. Fetch physiological readings
 # -----------------------------------------
+
+
+DEFAULT_PROFILES = {
+    persona.user_id: {
+        **persona.profile,
+        "first_name": persona.name.split(",")[0]
+    }
+    for persona in PERSONAS
+}
 
 def get_readings(user_id, date):
 
@@ -539,7 +549,7 @@ def lambda_handler(event, context):
 
         try:
 
-            profile = profiles.get(user_id, {})
+            profile = {**DEFAULT_PROFILES.get(user_id, {}), **profiles.get(user_id, {})}
 
             results.append(
                 process_user(
@@ -572,3 +582,4 @@ def lambda_handler(event, context):
         "statusCode": 200,
         "body": json.dumps(results, default=float)
     }
+
