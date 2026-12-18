@@ -18,7 +18,7 @@ table = dynamodb.Table(
     os.getenv("WEATHER_TABLE", "winter-weather")
 )
 
-LOCATION = os.getenv("LOCATION", "lucknow")
+LOCATION = os.getenv("LOCATION", "Lucknow")
 LATITUDE = float(os.getenv("LATITUDE", "26.85"))
 LONGITUDE = float(os.getenv("LONGITUDE", "80.95"))
 
