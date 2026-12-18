@@ -1,0 +1,7672 @@
+{
+ "riya_25": [
+  {
+   "status": "calibrating",
+   "days_of_history": 0,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.3,
+    "tmin": 11.0,
+    "pm25": 107.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-01",
+   "explanation": "Riya, we are still learning your normal pattern (0 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 1,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 11.1,
+    "pm25": 106.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-02",
+   "explanation": "Riya, we are still learning your normal pattern (1 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 2,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.5,
+    "tmin": 10.5,
+    "pm25": 94.0,
+    "temp_drop": 0.4
+   },
+   "date": "2026-11-03",
+   "explanation": "Riya, we are still learning your normal pattern (2 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 3,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 16.2,
+    "tmin": 9.0,
+    "pm25": 120.0,
+    "temp_drop": 1.3
+   },
+   "date": "2026-11-04",
+   "explanation": "Riya, we are still learning your normal pattern (3 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 4,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 18.2,
+    "tmin": 12.1,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-05",
+   "explanation": "Riya, we are still learning your normal pattern (4 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 5,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 9.1,
+    "pm25": 113.0,
+    "temp_drop": 0.3
+   },
+   "date": "2026-11-06",
+   "explanation": "Riya, we are still learning your normal pattern (5 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 6,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.0,
+    "tmin": 9.9,
+    "pm25": 88.0,
+    "temp_drop": 0.9
+   },
+   "date": "2026-11-07",
+   "explanation": "Riya, we are still learning your normal pattern (6 of 7 days so far)."
+  },
+  {
+   "status": "ok",
+   "score": 4.22,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.68,
+     "detail": "65 bpm vs your usual 61"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.52,
+     "detail": "118 mmHg vs your usual 112"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.49,
+     "detail": "62 ms vs your usual 68"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.42,
+     "detail": "5.1 h vs your usual 7.2"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 123 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 18.1,
+    "tmin": 11.1,
+    "pm25": 123.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.8,
+    "hrv": 68.3,
+    "bp_sys": 112.0,
+    "sleep_hours": 7.2
+   },
+   "date": "2026-11-08",
+   "explanation": "Riya, your winter strain level is elevated today, mainly because of resting heart rate (65 bpm vs your usual 61); blood pressure (118 mmHg vs your usual 112). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.13,
+     "detail": "113 mmHg vs your usual 112"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.1,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 94 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.82,
+     "detail": "78 ms vs your usual 66"
+    }
+   ],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 9.7,
+    "pm25": 94.0,
+    "temp_drop": 0.2
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.1,
+    "hrv": 66.4,
+    "bp_sys": 112.5,
+    "sleep_hours": 7.1
+   },
+   "date": "2026-11-09",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.61,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.65,
+     "detail": "63 bpm vs your usual 61"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 127 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.17,
+     "detail": "71 ms vs your usual 68"
+    }
+   ],
+   "env": {
+    "tmean": 17.7,
+    "tmin": 11.0,
+    "pm25": 127.0,
+    "temp_drop": 0.2
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.4,
+    "hrv": 68.3,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.2
+   },
+   "date": "2026-11-10",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.29,
+     "detail": "62 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.32,
+     "detail": "74 ms vs your usual 69"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.92,
+     "detail": "107 mmHg vs your usual 113"
+    }
+   ],
+   "env": {
+    "tmean": 17.4,
+    "tmin": 9.9,
+    "pm25": 83.0,
+    "temp_drop": 0.3
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.4,
+    "hrv": 69.4,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.3
+   },
+   "date": "2026-11-11",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 128 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.37,
+     "detail": "60 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.47,
+     "detail": "76 ms vs your usual 71"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.31,
+     "detail": "109 mmHg vs your usual 113"
+    }
+   ],
+   "env": {
+    "tmean": 17.8,
+    "tmin": 11.5,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.4,
+    "hrv": 70.6,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-11-12",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.41,
+     "detail": "114 mmHg vs your usual 112"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.18,
+     "detail": "PM2.5 199 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.07,
+     "detail": "1.3 C drop in 24h, overnight low 9 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.27,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.45,
+     "detail": "77 ms vs your usual 72"
+    }
+   ],
+   "env": {
+    "tmean": 16.5,
+    "tmin": 9.4,
+    "pm25": 199.0,
+    "temp_drop": 1.3
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.4,
+    "hrv": 72.2,
+    "bp_sys": 112.5,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-11-13",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.17,
+     "detail": "PM2.5 191 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.59,
+     "detail": "60 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.61,
+     "detail": "80 ms vs your usual 74"
+    }
+   ],
+   "env": {
+    "tmean": 16.8,
+    "tmin": 10.3,
+    "pm25": 191.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.4,
+    "hrv": 73.8,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.6
+   },
+   "date": "2026-11-14",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.27,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.84,
+     "detail": "67 ms vs your usual 75"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.18,
+     "detail": "PM2.5 196 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.12,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.09,
+     "detail": "7.2 h vs your usual 7.7"
+    }
+   ],
+   "env": {
+    "tmean": 16.3,
+    "tmin": 10.3,
+    "pm25": 196.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.1,
+    "hrv": 74.5,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.7
+   },
+   "date": "2026-11-15",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 106 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.33,
+     "detail": "112 mmHg vs your usual 113"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.36,
+     "detail": "60 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.66,
+     "detail": "81 ms vs your usual 75"
+    }
+   ],
+   "env": {
+    "tmean": 17.1,
+    "tmin": 10.4,
+    "pm25": 106.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.4,
+    "hrv": 74.5,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.7
+   },
+   "date": "2026-11-16",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.79,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.41,
+     "detail": "64 ms vs your usual 76"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.33,
+     "detail": "117 mmHg vs your usual 113"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.07,
+     "detail": "7.3 h vs your usual 7.7"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.06,
+     "detail": "0.8 C drop in 24h, overnight low 9 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.2,
+     "detail": "61 bpm vs your usual 61"
+    }
+   ],
+   "env": {
+    "tmean": 16.3,
+    "tmin": 8.6,
+    "pm25": 111.0,
+    "temp_drop": 0.8
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.1,
+    "hrv": 75.7,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.7
+   },
+   "date": "2026-11-17",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.33,
+     "detail": "114 mmHg vs your usual 113"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.14,
+     "detail": "73 ms vs your usual 75"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.6 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.05,
+     "detail": "PM2.5 85 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.98,
+     "detail": "59 bpm vs your usual 61"
+    }
+   ],
+   "env": {
+    "tmean": 15.7,
+    "tmin": 7.5,
+    "pm25": 85.0,
+    "temp_drop": 0.6
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 74.5,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-11-18",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Short sleep",
+     "contribution": 0.15,
+     "detail": "6.9 h vs your usual 7.7"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.07,
+     "detail": "73 ms vs your usual 73"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.58,
+     "detail": "59 bpm vs your usual 61"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -2.33,
+     "detail": "106 mmHg vs your usual 113"
+    }
+   ],
+   "env": {
+    "tmean": 15.0,
+    "tmin": 9.4,
+    "pm25": 82.0,
+    "temp_drop": 0.7
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.7,
+    "hrv": 73.4,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.7
+   },
+   "date": "2026-11-19",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.18,
+     "detail": "64 bpm vs your usual 61"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 110 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.36,
+     "detail": "77 ms vs your usual 73"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -2.0,
+     "detail": "107 mmHg vs your usual 113"
+    }
+   ],
+   "env": {
+    "tmean": 15.2,
+    "tmin": 8.1,
+    "pm25": 110.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.7,
+    "hrv": 72.9,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-11-20",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.1,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 95 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.06,
+     "detail": "0.0 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.52,
+     "detail": "89 ms vs your usual 73"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -3.33,
+     "detail": "103 mmHg vs your usual 113"
+    }
+   ],
+   "env": {
+    "tmean": 15.2,
+    "tmin": 7.6,
+    "pm25": 95.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.7,
+    "hrv": 73.4,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-11-21",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.08,
+     "detail": "0.5 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.52,
+     "detail": "60 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.33,
+     "detail": "89 ms vs your usual 75"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -3.92,
+     "detail": "97 mmHg vs your usual 113"
+    }
+   ],
+   "env": {
+    "tmean": 14.7,
+    "tmin": 7.8,
+    "pm25": 111.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.8,
+    "hrv": 75.1,
+    "bp_sys": 113.0,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-11-22",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.02,
+     "detail": "68 ms vs your usual 77"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.18,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 124 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -2.08,
+     "detail": "104 mmHg vs your usual 112"
+    }
+   ],
+   "env": {
+    "tmean": 15.8,
+    "tmin": 8.6,
+    "pm25": 124.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.7,
+    "hrv": 76.7,
+    "bp_sys": 112.5,
+    "sleep_hours": 7.7
+   },
+   "date": "2026-11-23",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 7.27,
+   "level": "High",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 3.03,
+     "detail": "50 ms vs your usual 75"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 2.38,
+     "detail": "67 bpm vs your usual 61"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.26,
+     "detail": "117 mmHg vs your usual 110"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.53,
+     "detail": "5.0 h vs your usual 7.7"
+    }
+   ],
+   "env": {
+    "tmean": 15.3,
+    "tmin": 9.0,
+    "pm25": 73.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.7,
+    "hrv": 75.1,
+    "bp_sys": 110.5,
+    "sleep_hours": 7.7
+   },
+   "date": "2026-11-24",
+   "explanation": "Riya, your winter strain level is high today, mainly because of HRV (50 ms vs your usual 75); resting heart rate (67 bpm vs your usual 61). You may want to limit early-morning outdoor exertion and keep warm. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.64,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.94,
+     "detail": "66 ms vs your usual 75"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.88,
+     "detail": "115 mmHg vs your usual 110"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.38,
+     "detail": "3.6 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.14,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.11,
+     "detail": "7.1 h vs your usual 7.7"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.11,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 111 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 11.7,
+    "tmin": 4.8,
+    "pm25": 111.0,
+    "temp_drop": 3.6
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.7,
+    "hrv": 75.1,
+    "bp_sys": 110.5,
+    "sleep_hours": 7.7
+   },
+   "date": "2026-11-25",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.09,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.26,
+     "detail": "60 ms vs your usual 75"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.16,
+     "detail": "0.0 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.12,
+     "detail": "PM2.5 137 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.1,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.61,
+     "detail": "109 mmHg vs your usual 112"
+    }
+   ],
+   "env": {
+    "tmean": 12.3,
+    "tmin": 5.3,
+    "pm25": 137.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.7,
+    "hrv": 74.8,
+    "bp_sys": 112.5,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-11-26",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.63,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.81,
+     "detail": "63 ms vs your usual 73"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.24,
+     "detail": "6.4 h vs your usual 7.6"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.13,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 98 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.61,
+     "detail": "109 mmHg vs your usual 112"
+    }
+   ],
+   "env": {
+    "tmean": 13.6,
+    "tmin": 6.1,
+    "pm25": 98.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.8,
+    "hrv": 72.9,
+    "bp_sys": 112.5,
+    "sleep_hours": 7.6
+   },
+   "date": "2026-11-27",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.79,
+     "detail": "115 mmHg vs your usual 110"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.12,
+     "detail": "0.3 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.06,
+     "detail": "PM2.5 88 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.19,
+     "detail": "73 ms vs your usual 70"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.16,
+     "detail": "58 bpm vs your usual 61"
+    }
+   ],
+   "env": {
+    "tmean": 13.3,
+    "tmin": 6.7,
+    "pm25": 88.0,
+    "temp_drop": 0.3
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.8,
+    "hrv": 70.1,
+    "bp_sys": 110.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-11-28",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 4.88,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.41,
+     "detail": "54 ms vs your usual 70"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.9,
+     "detail": "7.5 C drop in 24h, overnight low -2 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.88,
+     "detail": "116 mmHg vs your usual 110"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.84,
+     "detail": "63 bpm vs your usual 61"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.62,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.23,
+     "detail": "PM2.5 273 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 5.8,
+    "tmin": -2.1,
+    "pm25": 273.0,
+    "temp_drop": 7.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.8,
+    "hrv": 70.0,
+    "bp_sys": 110.5,
+    "sleep_hours": 7.3
+   },
+   "date": "2026-11-29",
+   "explanation": "Riya, your winter strain level is elevated today, mainly because of HRV (54 ms vs your usual 70); cold (7.5 C drop in 24h, overnight low -2 C). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 7.35,
+   "level": "High",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 2.74,
+     "detail": "42 ms vs your usual 70"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.84,
+     "detail": "65 bpm vs your usual 61"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.2,
+     "detail": "118 mmHg vs your usual 110"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.49,
+     "detail": "0.6 C drop in 24h, overnight low -1 C"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.48,
+     "detail": "5.0 h vs your usual 7.4"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.36,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.25,
+     "detail": "PM2.5 311 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 5.2,
+    "tmin": -1.3,
+    "pm25": 311.0,
+    "temp_drop": 0.6
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.8,
+    "hrv": 70.0,
+    "bp_sys": 110.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-11-30",
+   "explanation": "Riya, your winter strain level is high today, mainly because of HRV (42 ms vs your usual 70); resting heart rate (65 bpm vs your usual 61). You may want to limit early-morning outdoor exertion and keep warm. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.67,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.4,
+     "detail": "62 ms vs your usual 67"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.3,
+     "detail": "0.0 C drop in 24h, overnight low 2 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.26,
+     "detail": "62 bpm vs your usual 61"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.26,
+     "detail": "PM2.5 332 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.24,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.22,
+     "detail": "113 mmHg vs your usual 112"
+    }
+   ],
+   "env": {
+    "tmean": 7.9,
+    "tmin": 2.1,
+    "pm25": 332.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 60.9,
+    "hrv": 66.5,
+    "bp_sys": 111.5,
+    "sleep_hours": 7.3
+   },
+   "date": "2026-12-01",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.89,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.56,
+     "detail": "1.5 C drop in 24h, overnight low -2 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.48,
+     "detail": "114 mmHg vs your usual 111"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.32,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.3,
+     "detail": "63 ms vs your usual 67"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.19,
+     "detail": "PM2.5 214 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 6.4,
+    "tmin": -1.8,
+    "pm25": 214.0,
+    "temp_drop": 1.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 66.5,
+    "bp_sys": 111.0,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-02",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.98,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.8,
+     "detail": "116 mmHg vs your usual 111"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.52,
+     "detail": "62 bpm vs your usual 61"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.39,
+     "detail": "0.0 C drop in 24h, overnight low 0 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.13,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 129 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 9.1,
+    "tmin": 0.2,
+    "pm25": 129.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 64.3,
+    "bp_sys": 111.0,
+    "sleep_hours": 7.3
+   },
+   "date": "2026-12-03",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.35,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.44,
+     "detail": "116 mmHg vs your usual 114"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.12,
+     "detail": "PM2.5 133 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.08,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.26,
+     "detail": "67 ms vs your usual 63"
+    }
+   ],
+   "env": {
+    "tmean": 13.4,
+    "tmin": 6.8,
+    "pm25": 133.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.1,
+    "hrv": 63.4,
+    "bp_sys": 113.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-04",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.45,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.26,
+     "detail": "61 ms vs your usual 63"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.14,
+     "detail": "115 mmHg vs your usual 114"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 95 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 9.2,
+    "pm25": 95.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 63.4,
+    "bp_sys": 114.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-05",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.08,
+     "detail": "55 ms vs your usual 63"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.11,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 125 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.66,
+     "detail": "59 bpm vs your usual 61"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.56,
+     "detail": "110 mmHg vs your usual 115"
+    }
+   ],
+   "env": {
+    "tmean": 14.3,
+    "tmin": 6.5,
+    "pm25": 125.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 62.9,
+    "bp_sys": 115.0,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-06",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.26,
+     "detail": "60 ms vs your usual 62"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.22,
+     "detail": "1.0 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 110 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.31,
+     "detail": "114 mmHg vs your usual 115"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.86,
+     "detail": "59 bpm vs your usual 61"
+    }
+   ],
+   "env": {
+    "tmean": 13.3,
+    "tmin": 5.3,
+    "pm25": 110.0,
+    "temp_drop": 1.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 62.3,
+    "bp_sys": 115.0,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-07",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.27,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.86,
+     "detail": "63 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.51,
+     "detail": "58 ms vs your usual 62"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.19,
+     "detail": "0.9 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.33,
+     "detail": "111 mmHg vs your usual 115"
+    }
+   ],
+   "env": {
+    "tmean": 12.4,
+    "tmin": 5.9,
+    "pm25": 73.0,
+    "temp_drop": 0.9
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 61.6,
+    "bp_sys": 115.0,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-08",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.79,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.11,
+     "detail": "54 ms vs your usual 62"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.47,
+     "detail": "116 mmHg vs your usual 114"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.11,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 6.5,
+    "pm25": 81.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 61.6,
+    "bp_sys": 114.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-09",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.42,
+     "detail": "62 bpm vs your usual 61"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 128 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.49,
+     "detail": "65 ms vs your usual 61"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.41,
+     "detail": "110 mmHg vs your usual 114"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 6.8,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.0,
+    "hrv": 60.7,
+    "bp_sys": 114.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-10",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.03,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.57,
+     "detail": "63 bpm vs your usual 61"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.2,
+     "detail": "1.1 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 122 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.1,
+     "detail": "6.9 h vs your usual 7.4"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.22,
+     "detail": "63 ms vs your usual 62"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.78,
+     "detail": "112 mmHg vs your usual 114"
+    }
+   ],
+   "env": {
+    "tmean": 13.1,
+    "tmin": 5.9,
+    "pm25": 122.0,
+    "temp_drop": 1.1
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.1,
+    "hrv": 61.6,
+    "bp_sys": 114.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-11",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.08,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.06,
+     "detail": "PM2.5 91 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.19,
+     "detail": "61 bpm vs your usual 61"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.78,
+     "detail": "112 mmHg vs your usual 114"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.01,
+     "detail": "70 ms vs your usual 62"
+    }
+   ],
+   "env": {
+    "tmean": 13.7,
+    "tmin": 7.2,
+    "pm25": 91.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.4,
+    "hrv": 61.6,
+    "bp_sys": 114.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-12",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.09,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.08,
+     "detail": "PM2.5 105 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.4,
+     "detail": "60 bpm vs your usual 61"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.66,
+     "detail": "108 mmHg vs your usual 114"
+    }
+   ],
+   "env": {
+    "tmean": 14.4,
+    "tmin": 7.0,
+    "pm25": 105.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.4,
+    "hrv": 61.6,
+    "bp_sys": 114.0,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-12-13",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.84,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.86,
+     "detail": "117 mmHg vs your usual 114"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.52,
+     "detail": "62 bpm vs your usual 61"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.18,
+     "detail": "60 ms vs your usual 62"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.14,
+     "detail": "0.8 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.1,
+     "detail": "PM2.5 116 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 13.6,
+    "tmin": 6.9,
+    "pm25": 116.0,
+    "temp_drop": 0.8
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.1,
+    "hrv": 61.8,
+    "bp_sys": 113.5,
+    "sleep_hours": 7.4
+   },
+   "date": "2026-12-14",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.66,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.59,
+     "detail": "120 mmHg vs your usual 114"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.63,
+     "detail": "57 ms vs your usual 62"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.24,
+     "detail": "62 bpm vs your usual 61"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.1,
+     "detail": "PM2.5 116 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.07,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    }
+   ],
+   "env": {
+    "tmean": 14.4,
+    "tmin": 7.3,
+    "pm25": 116.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 61.1,
+    "hrv": 61.8,
+    "bp_sys": 113.5,
+    "sleep_hours": 7.5
+   },
+   "date": "2026-12-15",
+   "explanation": "Riya, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  }
+ ],
+ "suresh_60": [
+  {
+   "status": "calibrating",
+   "days_of_history": 0,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.3,
+    "tmin": 11.0,
+    "pm25": 107.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-01",
+   "explanation": "Suresh, we are still learning your normal pattern (0 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 1,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 11.1,
+    "pm25": 106.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-02",
+   "explanation": "Suresh, we are still learning your normal pattern (1 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 2,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.5,
+    "tmin": 10.5,
+    "pm25": 94.0,
+    "temp_drop": 0.4
+   },
+   "date": "2026-11-03",
+   "explanation": "Suresh, we are still learning your normal pattern (2 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 3,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 16.2,
+    "tmin": 9.0,
+    "pm25": 120.0,
+    "temp_drop": 1.3
+   },
+   "date": "2026-11-04",
+   "explanation": "Suresh, we are still learning your normal pattern (3 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 4,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 18.2,
+    "tmin": 12.1,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-05",
+   "explanation": "Suresh, we are still learning your normal pattern (4 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 5,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 9.1,
+    "pm25": 113.0,
+    "temp_drop": 0.3
+   },
+   "date": "2026-11-06",
+   "explanation": "Suresh, we are still learning your normal pattern (5 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 6,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.0,
+    "tmin": 9.9,
+    "pm25": 88.0,
+    "temp_drop": 0.9
+   },
+   "date": "2026-11-07",
+   "explanation": "Suresh, we are still learning your normal pattern (6 of 7 days so far)."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.18,
+     "detail": "PM2.5 123 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.22,
+     "detail": "24 ms vs your usual 24"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.66,
+     "detail": "76 bpm vs your usual 78"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -2.7,
+     "detail": "140 mmHg vs your usual 155"
+    }
+   ],
+   "env": {
+    "tmean": 18.1,
+    "tmin": 11.1,
+    "pm25": 123.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 77.5,
+    "hrv": 23.8,
+    "bp_sys": 155.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-08",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.08,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.82,
+     "detail": "80 bpm vs your usual 77"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.3,
+     "detail": "155 mmHg vs your usual 153"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 94 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.18,
+     "detail": "24 ms vs your usual 24"
+    }
+   ],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 9.7,
+    "pm25": 94.0,
+    "temp_drop": 0.2
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 77.0,
+    "hrv": 23.8,
+    "bp_sys": 153.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-09",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 3.68,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 2.45,
+     "detail": "18 ms vs your usual 24"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.53,
+     "detail": "158 mmHg vs your usual 155"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.48,
+     "detail": "79 bpm vs your usual 78"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.19,
+     "detail": "PM2.5 127 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 17.7,
+    "tmin": 11.0,
+    "pm25": 127.0,
+    "temp_drop": 0.2
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 77.5,
+    "hrv": 23.9,
+    "bp_sys": 155.0,
+    "sleep_hours": 6.1
+   },
+   "date": "2026-11-10",
+   "explanation": "Suresh, your winter strain level is elevated today, mainly because of HRV (18 ms vs your usual 24); blood pressure (158 mmHg vs your usual 155). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 3.45,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 2.54,
+     "detail": "168 mmHg vs your usual 155"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.79,
+     "detail": "22 ms vs your usual 24"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.11,
+     "detail": "5.7 h vs your usual 6.2"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.08,
+     "detail": "PM2.5 83 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.11,
+     "detail": "78 bpm vs your usual 78"
+    }
+   ],
+   "env": {
+    "tmean": 17.4,
+    "tmin": 9.9,
+    "pm25": 83.0,
+    "temp_drop": 0.3
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 77.8,
+    "hrv": 23.8,
+    "bp_sys": 155.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-11-11",
+   "explanation": "Suresh, your winter strain level is elevated today, mainly because of blood pressure (168 mmHg vs your usual 155); HRV (22 ms vs your usual 24). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.59,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 2.48,
+     "detail": "169 mmHg vs your usual 155"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.19,
+     "detail": "PM2.5 128 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.12,
+     "detail": "78 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": -2.19,
+     "detail": "31 ms vs your usual 24"
+    }
+   ],
+   "env": {
+    "tmean": 17.8,
+    "tmin": 11.5,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 77.5,
+    "hrv": 23.8,
+    "bp_sys": 155.0,
+    "sleep_hours": 6.1
+   },
+   "date": "2026-11-12",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.46,
+     "detail": "79 bpm vs your usual 78"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.31,
+     "detail": "PM2.5 199 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.13,
+     "detail": "5.6 h vs your usual 6.2"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.12,
+     "detail": "1.3 C drop in 24h, overnight low 9 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.07,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.07,
+     "detail": "156 mmHg vs your usual 156"
+    },
+    {
+     "name": "HRV",
+     "contribution": -2.06,
+     "detail": "32 ms vs your usual 24"
+    }
+   ],
+   "env": {
+    "tmean": 16.5,
+    "tmin": 9.4,
+    "pm25": 199.0,
+    "temp_drop": 1.3
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 77.7,
+    "hrv": 23.8,
+    "bp_sys": 156.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-11-13",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.06,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.88,
+     "detail": "80 bpm vs your usual 78"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.73,
+     "detail": "161 mmHg vs your usual 156"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.3,
+     "detail": "PM2.5 191 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.1,
+     "detail": "5.6 h vs your usual 6.1"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.94,
+     "detail": "28 ms vs your usual 24"
+    }
+   ],
+   "env": {
+    "tmean": 16.8,
+    "tmin": 10.3,
+    "pm25": 191.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 77.9,
+    "hrv": 23.9,
+    "bp_sys": 156.0,
+    "sleep_hours": 6.1
+   },
+   "date": "2026-11-14",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.31,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.05,
+     "detail": "163 mmHg vs your usual 157"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.77,
+     "detail": "21 ms vs your usual 24"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.3,
+     "detail": "PM2.5 196 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.12,
+     "detail": "78 bpm vs your usual 78"
+    }
+   ],
+   "env": {
+    "tmean": 16.3,
+    "tmin": 10.3,
+    "pm25": 196.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.1,
+    "hrv": 24.1,
+    "bp_sys": 157.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-15",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.65,
+     "detail": "161 mmHg vs your usual 158"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.15,
+     "detail": "PM2.5 106 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.08,
+     "detail": "24 ms vs your usual 24"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.76,
+     "detail": "76 bpm vs your usual 78"
+    }
+   ],
+   "env": {
+    "tmean": 17.1,
+    "tmin": 10.4,
+    "pm25": 106.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.3,
+    "hrv": 24.1,
+    "bp_sys": 158.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-16",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.16,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.8 C drop in 24h, overnight low 9 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.52,
+     "detail": "77 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": -2.43,
+     "detail": "37 ms vs your usual 24"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -2.61,
+     "detail": "146 mmHg vs your usual 158"
+    }
+   ],
+   "env": {
+    "tmean": 16.3,
+    "tmin": 8.6,
+    "pm25": 111.0,
+    "temp_drop": 0.8
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.3,
+    "hrv": 24.4,
+    "bp_sys": 158.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-11-17",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.23,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.0,
+     "detail": "81 bpm vs your usual 78"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.67,
+     "detail": "3.0 h vs your usual 6.3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.17,
+     "detail": "0.6 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 85 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.2,
+     "detail": "25 ms vs your usual 25"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.52,
+     "detail": "151 mmHg vs your usual 158"
+    }
+   ],
+   "env": {
+    "tmean": 15.7,
+    "tmin": 7.5,
+    "pm25": 85.0,
+    "temp_drop": 0.6
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.1,
+    "hrv": 24.5,
+    "bp_sys": 158.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-18",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.08,
+     "detail": "PM2.5 82 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.07,
+     "detail": "0.7 C drop in 24h, overnight low 9 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.31,
+     "detail": "77 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.74,
+     "detail": "28 ms vs your usual 25"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -2.28,
+     "detail": "145 mmHg vs your usual 158"
+    }
+   ],
+   "env": {
+    "tmean": 15.0,
+    "tmin": 9.4,
+    "pm25": 82.0,
+    "temp_drop": 0.7
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.3,
+    "hrv": 24.9,
+    "bp_sys": 158.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-11-19",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.15,
+     "detail": "PM2.5 110 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.07,
+     "detail": "0.0 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.11,
+     "detail": "31 ms vs your usual 26"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.51,
+     "detail": "74 bpm vs your usual 78"
+    }
+   ],
+   "env": {
+    "tmean": 15.2,
+    "tmin": 8.1,
+    "pm25": 110.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.3,
+    "hrv": 25.6,
+    "bp_sys": 157.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-20",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.12,
+     "detail": "PM2.5 95 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.0 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.56,
+     "detail": "152 mmHg vs your usual 156"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.37,
+     "detail": "74 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.5,
+     "detail": "37 ms vs your usual 26"
+    }
+   ],
+   "env": {
+    "tmean": 15.2,
+    "tmin": 7.6,
+    "pm25": 95.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.1,
+    "hrv": 25.8,
+    "bp_sys": 156.5,
+    "sleep_hours": 6.6
+   },
+   "date": "2026-11-21",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.16,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.15,
+     "detail": "6.0 h vs your usual 6.8"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.14,
+     "detail": "0.5 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.1,
+     "detail": "78 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.19,
+     "detail": "28 ms vs your usual 27"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.51,
+     "detail": "153 mmHg vs your usual 156"
+    }
+   ],
+   "env": {
+    "tmean": 14.7,
+    "tmin": 7.8,
+    "pm25": 111.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 77.7,
+    "hrv": 26.6,
+    "bp_sys": 156.5,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-22",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Short sleep",
+     "contribution": 0.27,
+     "detail": "5.2 h vs your usual 6.6"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.19,
+     "detail": "PM2.5 124 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.09,
+     "detail": "78 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.71,
+     "detail": "33 ms vs your usual 28"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.67,
+     "detail": "146 mmHg vs your usual 156"
+    }
+   ],
+   "env": {
+    "tmean": 15.8,
+    "tmin": 8.6,
+    "pm25": 124.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.0,
+    "hrv": 27.9,
+    "bp_sys": 156.5,
+    "sleep_hours": 6.6
+   },
+   "date": "2026-11-23",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.78,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.92,
+     "detail": "80 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.55,
+     "detail": "25 ms vs your usual 28"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.05,
+     "detail": "PM2.5 73 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.8,
+     "detail": "151 mmHg vs your usual 156"
+    }
+   ],
+   "env": {
+    "tmean": 15.3,
+    "tmin": 9.0,
+    "pm25": 73.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.0,
+    "hrv": 28.2,
+    "bp_sys": 156.5,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-24",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.83,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.12,
+     "detail": "81 bpm vs your usual 78"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.65,
+     "detail": "3.6 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.2,
+     "detail": "27 ms vs your usual 28"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.18,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.16,
+     "detail": "5.5 h vs your usual 6.3"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.16,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.64,
+     "detail": "149 mmHg vs your usual 154"
+    }
+   ],
+   "env": {
+    "tmean": 11.7,
+    "tmin": 4.8,
+    "pm25": 111.0,
+    "temp_drop": 3.6
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.0,
+    "hrv": 28.2,
+    "bp_sys": 154.5,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-25",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.68,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.88,
+     "detail": "81 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.84,
+     "detail": "24 ms vs your usual 28"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.28,
+     "detail": "0.0 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.21,
+     "detail": "PM2.5 137 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.1,
+     "detail": "5.8 h vs your usual 6.3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.1,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.74,
+     "detail": "147 mmHg vs your usual 152"
+    }
+   ],
+   "env": {
+    "tmean": 12.3,
+    "tmin": 5.3,
+    "pm25": 137.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.1,
+    "hrv": 28.2,
+    "bp_sys": 152.5,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-26",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.22,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.13,
+     "detail": "PM2.5 98 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.08,
+     "detail": "79 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.08,
+     "detail": "28 ms vs your usual 28"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.51,
+     "detail": "148 mmHg vs your usual 152"
+    }
+   ],
+   "env": {
+    "tmean": 13.6,
+    "tmin": 6.1,
+    "pm25": 98.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.3,
+    "hrv": 27.9,
+    "bp_sys": 151.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-11-27",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 3.7,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.61,
+     "detail": "20 ms vs your usual 28"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.12,
+     "detail": "158 mmHg vs your usual 151"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.6,
+     "detail": "80 bpm vs your usual 78"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.2,
+     "detail": "0.3 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.1,
+     "detail": "PM2.5 88 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 13.3,
+    "tmin": 6.7,
+    "pm25": 88.0,
+    "temp_drop": 0.3
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.3,
+    "hrv": 27.9,
+    "bp_sys": 151.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-28",
+   "explanation": "Suresh, your winter strain level is elevated today, mainly because of HRV (20 ms vs your usual 28); blood pressure (158 mmHg vs your usual 151). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 12.11,
+   "level": "High",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 3.98,
+     "detail": "176 mmHg vs your usual 151"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 2.66,
+     "detail": "88 bpm vs your usual 78"
+    },
+    {
+     "name": "HRV",
+     "contribution": 2.5,
+     "detail": "16 ms vs your usual 28"
+    },
+    {
+     "name": "Cold",
+     "contribution": 1.53,
+     "detail": "7.5 C drop in 24h, overnight low -2 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 1.05,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.39,
+     "detail": "PM2.5 273 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 5.8,
+    "tmin": -2.1,
+    "pm25": 273.0,
+    "temp_drop": 7.5
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.3,
+    "hrv": 27.5,
+    "bp_sys": 151.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-29",
+   "explanation": "Suresh, your winter strain level is high today, mainly because of blood pressure (176 mmHg vs your usual 151); resting heart rate (88 bpm vs your usual 78). You may want to limit early-morning outdoor exertion and keep warm. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 10.4,
+   "level": "High",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 3.35,
+     "detail": "172 mmHg vs your usual 151"
+    },
+    {
+     "name": "HRV",
+     "contribution": 2.64,
+     "detail": "16 ms vs your usual 28"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 2.24,
+     "detail": "87 bpm vs your usual 78"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.83,
+     "detail": "0.6 C drop in 24h, overnight low -1 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.62,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.42,
+     "detail": "PM2.5 311 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.3,
+     "detail": "4.8 h vs your usual 6.3"
+    }
+   ],
+   "env": {
+    "tmean": 5.2,
+    "tmin": -1.3,
+    "pm25": 311.0,
+    "temp_drop": 0.6
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 78.4,
+    "hrv": 27.5,
+    "bp_sys": 151.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-30",
+   "explanation": "Suresh, your winter strain level is high today, mainly because of blood pressure (172 mmHg vs your usual 151); HRV (16 ms vs your usual 28). You may want to limit early-morning outdoor exertion and keep warm. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.58,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.85,
+     "detail": "23 ms vs your usual 28"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.52,
+     "detail": "0.0 C drop in 24h, overnight low 2 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.44,
+     "detail": "PM2.5 332 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.4,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.22,
+     "detail": "80 bpm vs your usual 79"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.16,
+     "detail": "5.4 h vs your usual 6.2"
+    }
+   ],
+   "env": {
+    "tmean": 7.9,
+    "tmin": 2.1,
+    "pm25": 332.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 79.4,
+    "hrv": 27.5,
+    "bp_sys": 151.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-01",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.63,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.99,
+     "detail": "21 ms vs your usual 26"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.95,
+     "detail": "1.5 C drop in 24h, overnight low -2 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.55,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.32,
+     "detail": "PM2.5 214 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.41,
+     "detail": "79 bpm vs your usual 80"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.78,
+     "detail": "147 mmHg vs your usual 151"
+    }
+   ],
+   "env": {
+    "tmean": 6.4,
+    "tmin": -1.8,
+    "pm25": 214.0,
+    "temp_drop": 1.5
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.2,
+    "hrv": 26.2,
+    "bp_sys": 151.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-12-02",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 3.99,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 2.04,
+     "detail": "85 bpm vs your usual 79"
+    },
+    {
+     "name": "HRV",
+     "contribution": 1.75,
+     "detail": "16 ms vs your usual 26"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.66,
+     "detail": "0.0 C drop in 24h, overnight low 0 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.23,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.2,
+     "detail": "PM2.5 129 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.88,
+     "detail": "146 mmHg vs your usual 151"
+    }
+   ],
+   "env": {
+    "tmean": 9.1,
+    "tmin": 0.2,
+    "pm25": 129.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 79.4,
+    "hrv": 26.0,
+    "bp_sys": 151.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-03",
+   "explanation": "Suresh, your winter strain level is elevated today, mainly because of resting heart rate (85 bpm vs your usual 79); HRV (16 ms vs your usual 26). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 3.18,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.57,
+     "detail": "86 bpm vs your usual 80"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.84,
+     "detail": "19 ms vs your usual 24"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.35,
+     "detail": "153 mmHg vs your usual 151"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.2,
+     "detail": "PM2.5 133 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.16,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    }
+   ],
+   "env": {
+    "tmean": 13.4,
+    "tmin": 6.8,
+    "pm25": 133.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.2,
+    "hrv": 24.4,
+    "bp_sys": 151.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-04",
+   "explanation": "Suresh, your winter strain level is elevated today, mainly because of resting heart rate (86 bpm vs your usual 80); HRV (19 ms vs your usual 24). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.13,
+     "detail": "81 bpm vs your usual 80"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.12,
+     "detail": "PM2.5 95 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.19,
+     "detail": "150 mmHg vs your usual 151"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.4,
+     "detail": "26 ms vs your usual 23"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 9.2,
+    "pm25": 95.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.4,
+    "hrv": 23.2,
+    "bp_sys": 151.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-05",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.19,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.19,
+     "detail": "PM2.5 125 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.18,
+     "detail": "5.3 h vs your usual 6.2"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.2,
+     "detail": "25 ms vs your usual 23"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.76,
+     "detail": "147 mmHg vs your usual 150"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.84,
+     "detail": "78 bpm vs your usual 81"
+    }
+   ],
+   "env": {
+    "tmean": 14.3,
+    "tmin": 6.5,
+    "pm25": 125.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.6,
+    "hrv": 23.2,
+    "bp_sys": 150.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-06",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 5.82,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 4.0,
+     "detail": "172 mmHg vs your usual 150"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.76,
+     "detail": "19 ms vs your usual 23"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.37,
+     "detail": "1.0 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.28,
+     "detail": "82 bpm vs your usual 81"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.16,
+     "detail": "5.4 h vs your usual 6.2"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.15,
+     "detail": "PM2.5 110 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.1,
+     "detail": "cold air and smog on the same day"
+    }
+   ],
+   "env": {
+    "tmean": 13.3,
+    "tmin": 5.3,
+    "pm25": 110.0,
+    "temp_drop": 1.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.6,
+    "hrv": 23.2,
+    "bp_sys": 149.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-07",
+   "explanation": "Suresh, your winter strain level is elevated today, mainly because of blood pressure (172 mmHg vs your usual 150); HRV (19 ms vs your usual 23). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.36,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.26,
+     "detail": "157 mmHg vs your usual 150"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.32,
+     "detail": "0.9 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.05,
+     "detail": "PM2.5 73 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.08,
+     "detail": "22 ms vs your usual 22"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.22,
+     "detail": "80 bpm vs your usual 81"
+    }
+   ],
+   "env": {
+    "tmean": 12.4,
+    "tmin": 5.9,
+    "pm25": 73.0,
+    "temp_drop": 0.9
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.8,
+    "hrv": 21.9,
+    "bp_sys": 150.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-08",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.85,
+     "detail": "160 mmHg vs your usual 150"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.33,
+     "detail": "4.7 h vs your usual 6.3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.19,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.08,
+     "detail": "PM2.5 81 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.29,
+     "detail": "29 ms vs your usual 22"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -2.23,
+     "detail": "74 bpm vs your usual 81"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 6.5,
+    "pm25": 81.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.8,
+    "hrv": 21.7,
+    "bp_sys": 150.5,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-12-09",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.73,
+     "detail": "157 mmHg vs your usual 152"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.19,
+     "detail": "PM2.5 128 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.16,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.67,
+     "detail": "25 ms vs your usual 22"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.45,
+     "detail": "75 bpm vs your usual 81"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 6.8,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.6,
+    "hrv": 21.7,
+    "bp_sys": 152.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-12-10",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.96,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Short sleep",
+     "contribution": 0.41,
+     "detail": "4.6 h vs your usual 6.7"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.35,
+     "detail": "82 bpm vs your usual 80"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.33,
+     "detail": "20 ms vs your usual 22"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.33,
+     "detail": "1.1 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.25,
+     "detail": "157 mmHg vs your usual 155"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.18,
+     "detail": "PM2.5 122 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.11,
+     "detail": "cold air and smog on the same day"
+    }
+   ],
+   "env": {
+    "tmean": 13.1,
+    "tmin": 5.9,
+    "pm25": 122.0,
+    "temp_drop": 1.1
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.3,
+    "hrv": 21.7,
+    "bp_sys": 155.0,
+    "sleep_hours": 6.7
+   },
+   "date": "2026-12-11",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.13,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 91 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.69,
+     "detail": "151 mmHg vs your usual 157"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.03,
+     "detail": "26 ms vs your usual 21"
+    }
+   ],
+   "env": {
+    "tmean": 13.7,
+    "tmin": 7.2,
+    "pm25": 91.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.7,
+    "hrv": 20.7,
+    "bp_sys": 157.0,
+    "sleep_hours": 6.4
+   },
+   "date": "2026-12-12",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.15,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.14,
+     "detail": "PM2.5 105 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.44,
+     "detail": "152 mmHg vs your usual 155"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.76,
+     "detail": "26 ms vs your usual 22"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.17,
+     "detail": "76 bpm vs your usual 81"
+    }
+   ],
+   "env": {
+    "tmean": 14.4,
+    "tmin": 7.0,
+    "pm25": 105.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.8,
+    "hrv": 21.7,
+    "bp_sys": 155.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-13",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.56,
+     "detail": "156 mmHg vs your usual 152"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.23,
+     "detail": "0.8 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.17,
+     "detail": "PM2.5 116 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.11,
+     "detail": "6.2 h vs your usual 6.8"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.07,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.81,
+     "detail": "28 ms vs your usual 22"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.36,
+     "detail": "75 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 13.6,
+    "tmin": 6.9,
+    "pm25": 116.0,
+    "temp_drop": 0.8
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.3,
+    "hrv": 22.4,
+    "bp_sys": 152.5,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-14",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.53,
+     "detail": "21 ms vs your usual 24"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.17,
+     "detail": "PM2.5 116 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.13,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.99,
+     "detail": "140 mmHg vs your usual 152"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -2.32,
+     "detail": "71 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 14.4,
+    "tmin": 7.3,
+    "pm25": 116.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.7,
+   "baseline": {
+    "resting_hr": 80.1,
+    "hrv": 23.6,
+    "bp_sys": 152.5,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-15",
+   "explanation": "Suresh, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  }
+ ],
+ "anil_45": [
+  {
+   "status": "calibrating",
+   "days_of_history": 0,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.3,
+    "tmin": 11.0,
+    "pm25": 107.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-01",
+   "explanation": "Anil, we are still learning your normal pattern (0 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 1,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 11.1,
+    "pm25": 106.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-02",
+   "explanation": "Anil, we are still learning your normal pattern (1 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 2,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.5,
+    "tmin": 10.5,
+    "pm25": 94.0,
+    "temp_drop": 0.4
+   },
+   "date": "2026-11-03",
+   "explanation": "Anil, we are still learning your normal pattern (2 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 3,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 16.2,
+    "tmin": 9.0,
+    "pm25": 120.0,
+    "temp_drop": 1.3
+   },
+   "date": "2026-11-04",
+   "explanation": "Anil, we are still learning your normal pattern (3 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 4,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 18.2,
+    "tmin": 12.1,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-05",
+   "explanation": "Anil, we are still learning your normal pattern (4 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 5,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 9.1,
+    "pm25": 113.0,
+    "temp_drop": 0.3
+   },
+   "date": "2026-11-06",
+   "explanation": "Anil, we are still learning your normal pattern (5 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 6,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.0,
+    "tmin": 9.9,
+    "pm25": 88.0,
+    "temp_drop": 0.9
+   },
+   "date": "2026-11-07",
+   "explanation": "Anil, we are still learning your normal pattern (6 of 7 days so far)."
+  },
+  {
+   "status": "ok",
+   "score": 0.83,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.49,
+     "detail": "138 mmHg vs your usual 131"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.26,
+     "detail": "4.5 h vs your usual 5.8"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.13,
+     "detail": "PM2.5 123 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.28,
+     "detail": "31 ms vs your usual 30"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.77,
+     "detail": "78 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 18.1,
+    "tmin": 11.1,
+    "pm25": 123.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.2,
+    "hrv": 30.0,
+    "bp_sys": 131.0,
+    "sleep_hours": 5.8
+   },
+   "date": "2026-11-08",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.11,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.68,
+     "detail": "27 ms vs your usual 30"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.59,
+     "detail": "135 mmHg vs your usual 132"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.08,
+     "detail": "PM2.5 94 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.25,
+     "detail": "79 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 9.7,
+    "pm25": 94.0,
+    "temp_drop": 0.2
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.8,
+    "hrv": 30.0,
+    "bp_sys": 132.0,
+    "sleep_hours": 5.8
+   },
+   "date": "2026-11-09",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.15,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.73,
+     "detail": "27 ms vs your usual 30"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.27,
+     "detail": "80 bpm vs your usual 79"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.13,
+     "detail": "PM2.5 127 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 17.7,
+    "tmin": 11.0,
+    "pm25": 127.0,
+    "temp_drop": 0.2
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.3,
+    "hrv": 30.0,
+    "bp_sys": 133.0,
+    "sleep_hours": 5.8
+   },
+   "date": "2026-11-10",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.51,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.22,
+     "detail": "25 ms vs your usual 30"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.74,
+     "detail": "82 bpm vs your usual 80"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.06,
+     "detail": "PM2.5 83 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.53,
+     "detail": "131 mmHg vs your usual 133"
+    }
+   ],
+   "env": {
+    "tmean": 17.4,
+    "tmin": 9.9,
+    "pm25": 83.0,
+    "temp_drop": 0.3
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.7,
+    "hrv": 29.6,
+    "bp_sys": 133.0,
+    "sleep_hours": 5.9
+   },
+   "date": "2026-11-11",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 5.39,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.93,
+     "detail": "22 ms vs your usual 29"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.88,
+     "detail": "140 mmHg vs your usual 133"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.44,
+     "detail": "84 bpm vs your usual 80"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.14,
+     "detail": "PM2.5 128 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 17.8,
+    "tmin": 11.5,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.0,
+    "hrv": 29.3,
+    "bp_sys": 133.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-12",
+   "explanation": "Anil, your winter strain level is elevated today, mainly because of HRV (22 ms vs your usual 29); blood pressure (140 mmHg vs your usual 133). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 6.03,
+   "level": "High",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 2.8,
+     "detail": "20 ms vs your usual 29"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 2.17,
+     "detail": "141 mmHg vs your usual 133"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.72,
+     "detail": "82 bpm vs your usual 80"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.22,
+     "detail": "PM2.5 199 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.09,
+     "detail": "1.3 C drop in 24h, overnight low 9 C"
+    }
+   ],
+   "env": {
+    "tmean": 16.5,
+    "tmin": 9.4,
+    "pm25": 199.0,
+    "temp_drop": 1.3
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.1,
+    "hrv": 28.7,
+    "bp_sys": 133.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-13",
+   "explanation": "Anil, your winter strain level is high today, mainly because of HRV (20 ms vs your usual 29); blood pressure (141 mmHg vs your usual 133). You may want to limit early-morning outdoor exertion and keep warm. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 4.59,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.89,
+     "detail": "22 ms vs your usual 28"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.29,
+     "detail": "84 bpm vs your usual 80"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.1,
+     "detail": "137 mmHg vs your usual 133"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.21,
+     "detail": "PM2.5 191 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.1,
+     "detail": "5.6 h vs your usual 6.1"
+    }
+   ],
+   "env": {
+    "tmean": 16.8,
+    "tmin": 10.3,
+    "pm25": 191.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.2,
+    "hrv": 28.2,
+    "bp_sys": 133.0,
+    "sleep_hours": 6.1
+   },
+   "date": "2026-11-14",
+   "explanation": "Anil, your winter strain level is elevated today, mainly because of HRV (22 ms vs your usual 28); resting heart rate (84 bpm vs your usual 80). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.66,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.74,
+     "detail": "142 mmHg vs your usual 134"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.95,
+     "detail": "24 ms vs your usual 28"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.29,
+     "detail": "4.6 h vs your usual 6.0"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.21,
+     "detail": "PM2.5 196 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.58,
+     "detail": "79 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 16.3,
+    "tmin": 10.3,
+    "pm25": 196.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.5,
+    "hrv": 27.8,
+    "bp_sys": 134.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-15",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.1,
+     "detail": "PM2.5 106 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.09,
+     "detail": "5.6 h vs your usual 6.0"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.53,
+     "detail": "132 mmHg vs your usual 135"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.93,
+     "detail": "32 ms vs your usual 27"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.85,
+     "detail": "75 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 17.1,
+    "tmin": 10.4,
+    "pm25": 106.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.5,
+    "hrv": 27.4,
+    "bp_sys": 135.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-16",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.56,
+     "detail": "143 mmHg vs your usual 135"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.07,
+     "detail": "0.8 C drop in 24h, overnight low 9 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.13,
+     "detail": "35 ms vs your usual 28"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.81,
+     "detail": "75 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 16.3,
+    "tmin": 8.6,
+    "pm25": 111.0,
+    "temp_drop": 0.8
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.3,
+    "hrv": 27.7,
+    "bp_sys": 135.0,
+    "sleep_hours": 5.9
+   },
+   "date": "2026-11-17",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.12,
+     "detail": "0.6 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.06,
+     "detail": "PM2.5 85 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.24,
+     "detail": "29 ms vs your usual 28"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.33,
+     "detail": "78 bpm vs your usual 80"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.7,
+     "detail": "132 mmHg vs your usual 136"
+    }
+   ],
+   "env": {
+    "tmean": 15.7,
+    "tmin": 7.5,
+    "pm25": 85.0,
+    "temp_drop": 0.6
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.7,
+    "hrv": 27.7,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-18",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.37,
+     "detail": "26 ms vs your usual 28"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.06,
+     "detail": "PM2.5 82 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.18,
+     "detail": "79 bpm vs your usual 79"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.53,
+     "detail": "133 mmHg vs your usual 136"
+    }
+   ],
+   "env": {
+    "tmean": 15.0,
+    "tmin": 9.4,
+    "pm25": 82.0,
+    "temp_drop": 0.7
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.3,
+    "hrv": 27.7,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-11-19",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.46,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.06,
+     "detail": "22 ms vs your usual 27"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.76,
+     "detail": "81 bpm vs your usual 79"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.35,
+     "detail": "4.4 h vs your usual 6.2"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 110 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.88,
+     "detail": "131 mmHg vs your usual 136"
+    }
+   ],
+   "env": {
+    "tmean": 15.2,
+    "tmin": 8.1,
+    "pm25": 110.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.2,
+    "hrv": 27.1,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-11-20",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.77,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.72,
+     "detail": "81 bpm vs your usual 79"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.53,
+     "detail": "23 ms vs your usual 26"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.35,
+     "detail": "138 mmHg vs your usual 136"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.08,
+     "detail": "PM2.5 95 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.07,
+     "detail": "0.0 C drop in 24h, overnight low 8 C"
+    }
+   ],
+   "env": {
+    "tmean": 15.2,
+    "tmin": 7.6,
+    "pm25": 95.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.2,
+    "hrv": 26.3,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-11-21",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.33,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.95,
+     "detail": "83 bpm vs your usual 80"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.28,
+     "detail": "24 ms vs your usual 25"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.1,
+     "detail": "5.8 h vs your usual 6.3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.5 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.23,
+     "detail": "129 mmHg vs your usual 136"
+    }
+   ],
+   "env": {
+    "tmean": 14.7,
+    "tmin": 7.8,
+    "pm25": 111.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.5,
+    "hrv": 25.2,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-22",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Short sleep",
+     "contribution": 0.4,
+     "detail": "4.3 h vs your usual 6.3"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.13,
+     "detail": "PM2.5 124 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.57,
+     "detail": "27 ms vs your usual 24"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.06,
+     "detail": "77 bpm vs your usual 81"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -2.61,
+     "detail": "122 mmHg vs your usual 134"
+    }
+   ],
+   "env": {
+    "tmean": 15.8,
+    "tmin": 8.6,
+    "pm25": 124.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.5,
+    "hrv": 24.2,
+    "bp_sys": 134.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-11-23",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Short sleep",
+     "contribution": 0.48,
+     "detail": "3.7 h vs your usual 6.1"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.44,
+     "detail": "82 bpm vs your usual 81"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.88,
+     "detail": "29 ms vs your usual 24"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.75,
+     "detail": "123 mmHg vs your usual 133"
+    }
+   ],
+   "env": {
+    "tmean": 15.3,
+    "tmin": 9.0,
+    "pm25": 73.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.5,
+    "hrv": 24.2,
+    "bp_sys": 133.0,
+    "sleep_hours": 6.1
+   },
+   "date": "2026-11-24",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.96,
+     "detail": "85 bpm vs your usual 81"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.46,
+     "detail": "3.6 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.13,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.51,
+     "detail": "129 mmHg vs your usual 132"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.31,
+     "detail": "32 ms vs your usual 24"
+    }
+   ],
+   "env": {
+    "tmean": 11.7,
+    "tmin": 4.8,
+    "pm25": 111.0,
+    "temp_drop": 3.6
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 81.2,
+    "hrv": 24.2,
+    "bp_sys": 132.5,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-11-25",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.8,
+     "detail": "138 mmHg vs your usual 132"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.2,
+     "detail": "0.0 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.15,
+     "detail": "PM2.5 137 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.07,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.48,
+     "detail": "79 bpm vs your usual 81"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.86,
+     "detail": "38 ms vs your usual 25"
+    }
+   ],
+   "env": {
+    "tmean": 12.3,
+    "tmin": 5.3,
+    "pm25": 137.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 81.2,
+    "hrv": 24.6,
+    "bp_sys": 132.5,
+    "sleep_hours": 6.1
+   },
+   "date": "2026-11-26",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.02,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.51,
+     "detail": "136 mmHg vs your usual 132"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.15,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 98 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.14,
+     "detail": "27 ms vs your usual 26"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.66,
+     "detail": "78 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 13.6,
+    "tmin": 6.1,
+    "pm25": 98.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.2,
+    "hrv": 26.4,
+    "bp_sys": 132.5,
+    "sleep_hours": 5.8
+   },
+   "date": "2026-11-27",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.24,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.14,
+     "detail": "139 mmHg vs your usual 132"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.33,
+     "detail": "25 ms vs your usual 27"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.14,
+     "detail": "0.3 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 88 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.47,
+     "detail": "77 bpm vs your usual 79"
+    }
+   ],
+   "env": {
+    "tmean": 13.3,
+    "tmin": 6.7,
+    "pm25": 88.0,
+    "temp_drop": 0.3
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.0,
+    "hrv": 27.2,
+    "bp_sys": 132.5,
+    "sleep_hours": 5.8
+   },
+   "date": "2026-11-28",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 3.94,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 1.08,
+     "detail": "7.5 C drop in 24h, overnight low -2 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.91,
+     "detail": "22 ms vs your usual 27"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.74,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.53,
+     "detail": "81 bpm vs your usual 79"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.4,
+     "detail": "135 mmHg vs your usual 132"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.27,
+     "detail": "PM2.5 273 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 5.8,
+    "tmin": -2.1,
+    "pm25": 273.0,
+    "temp_drop": 7.5
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 78.8,
+    "hrv": 27.2,
+    "bp_sys": 132.5,
+    "sleep_hours": 5.8
+   },
+   "date": "2026-11-29",
+   "explanation": "Anil, your winter strain level is elevated today, mainly because of cold (7.5 C drop in 24h, overnight low -2 C); HRV (22 ms vs your usual 27). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 4.63,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 3.21,
+     "detail": "149 mmHg vs your usual 132"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.58,
+     "detail": "0.6 C drop in 24h, overnight low -1 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.44,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.3,
+     "detail": "PM2.5 311 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.07,
+     "detail": "27 ms vs your usual 27"
+    }
+   ],
+   "env": {
+    "tmean": 5.2,
+    "tmin": -1.3,
+    "pm25": 311.0,
+    "temp_drop": 0.6
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.0,
+    "hrv": 27.2,
+    "bp_sys": 132.5,
+    "sleep_hours": 5.8
+   },
+   "date": "2026-11-30",
+   "explanation": "Anil, your winter strain level is elevated today, mainly because of blood pressure (149 mmHg vs your usual 132); cold (0.6 C drop in 24h, overnight low -1 C). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 7.78,
+   "level": "High",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 2.65,
+     "detail": "89 bpm vs your usual 79"
+    },
+    {
+     "name": "HRV",
+     "contribution": 2.1,
+     "detail": "18 ms vs your usual 27"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 2.07,
+     "detail": "147 mmHg vs your usual 134"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.36,
+     "detail": "0.0 C drop in 24h, overnight low 2 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.31,
+     "detail": "PM2.5 332 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.28,
+     "detail": "cold air and smog on the same day"
+    }
+   ],
+   "env": {
+    "tmean": 7.9,
+    "tmin": 2.1,
+    "pm25": 332.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.2,
+    "hrv": 26.9,
+    "bp_sys": 134.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-12-01",
+   "explanation": "Anil, your winter strain level is high today, mainly because of resting heart rate (89 bpm vs your usual 79); HRV (18 ms vs your usual 27). You may want to limit early-morning outdoor exertion and keep warm. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 7.43,
+   "level": "High",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 2.35,
+     "detail": "17 ms vs your usual 26"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 2.23,
+     "detail": "148 mmHg vs your usual 134"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.56,
+     "detail": "86 bpm vs your usual 80"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.67,
+     "detail": "1.5 C drop in 24h, overnight low -2 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.39,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.23,
+     "detail": "PM2.5 214 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 6.4,
+    "tmin": -1.8,
+    "pm25": 214.0,
+    "temp_drop": 1.5
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.0,
+    "hrv": 26.2,
+    "bp_sys": 134.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-12-02",
+   "explanation": "Anil, your winter strain level is high today, mainly because of HRV (17 ms vs your usual 26); blood pressure (148 mmHg vs your usual 134). You may want to limit early-morning outdoor exertion and keep warm. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.8,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.56,
+     "detail": "23 ms vs your usual 25"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.46,
+     "detail": "0.0 C drop in 24h, overnight low 0 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.16,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.14,
+     "detail": "PM2.5 129 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.07,
+     "detail": "135 mmHg vs your usual 136"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.46,
+     "detail": "79 bpm vs your usual 81"
+    }
+   ],
+   "env": {
+    "tmean": 9.1,
+    "tmin": 0.2,
+    "pm25": 129.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.9,
+    "hrv": 25.4,
+    "bp_sys": 135.5,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-12-03",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.53,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.74,
+     "detail": "141 mmHg vs your usual 136"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.45,
+     "detail": "3.7 h vs your usual 6.0"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.29,
+     "detail": "23 ms vs your usual 24"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.14,
+     "detail": "PM2.5 133 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.12,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.25,
+     "detail": "80 bpm vs your usual 81"
+    }
+   ],
+   "env": {
+    "tmean": 13.4,
+    "tmin": 6.8,
+    "pm25": 133.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.9,
+    "hrv": 24.3,
+    "bp_sys": 135.5,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-12-04",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.08,
+     "detail": "PM2.5 95 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.17,
+     "detail": "80 bpm vs your usual 80"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.12,
+     "detail": "128 mmHg vs your usual 137"
+    },
+    {
+     "name": "HRV",
+     "contribution": -2.17,
+     "detail": "38 ms vs your usual 24"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 9.2,
+    "pm25": 95.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 80.4,
+    "hrv": 24.3,
+    "bp_sys": 137.0,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-12-05",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.51,
+     "detail": "82 bpm vs your usual 80"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.13,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.13,
+     "detail": "PM2.5 125 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.06,
+     "detail": "135 mmHg vs your usual 136"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.91,
+     "detail": "32 ms vs your usual 26"
+    }
+   ],
+   "env": {
+    "tmean": 14.3,
+    "tmin": 6.5,
+    "pm25": 125.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.9,
+    "hrv": 25.9,
+    "bp_sys": 135.5,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-12-06",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.26,
+     "detail": "1.0 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.19,
+     "detail": "137 mmHg vs your usual 136"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 110 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.07,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.3,
+     "detail": "79 bpm vs your usual 80"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.75,
+     "detail": "33 ms vs your usual 27"
+    }
+   ],
+   "env": {
+    "tmean": 13.3,
+    "tmin": 5.3,
+    "pm25": 110.0,
+    "temp_drop": 1.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.9,
+    "hrv": 26.9,
+    "bp_sys": 135.5,
+    "sleep_hours": 6.0
+   },
+   "date": "2026-12-07",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.17,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.07,
+     "detail": "142 mmHg vs your usual 136"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.22,
+     "detail": "0.9 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.09,
+     "detail": "5.7 h vs your usual 6.2"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.56,
+     "detail": "32 ms vs your usual 27"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.71,
+     "detail": "78 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 12.4,
+    "tmin": 5.9,
+    "pm25": 73.0,
+    "temp_drop": 0.9
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.9,
+    "hrv": 27.1,
+    "bp_sys": 136.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-08",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.29,
+     "detail": "25 ms vs your usual 27"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.13,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.05,
+     "detail": "PM2.5 81 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.54,
+     "detail": "135 mmHg vs your usual 138"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.88,
+     "detail": "77 bpm vs your usual 80"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 6.5,
+    "pm25": 81.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.5,
+    "hrv": 27.1,
+    "bp_sys": 137.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-09",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Short sleep",
+     "contribution": 0.23,
+     "detail": "5.0 h vs your usual 6.2"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.14,
+     "detail": "PM2.5 128 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.12,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.1,
+     "detail": "25 ms vs your usual 26"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.37,
+     "detail": "78 bpm vs your usual 79"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.86,
+     "detail": "134 mmHg vs your usual 138"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 6.8,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.2,
+    "hrv": 25.9,
+    "bp_sys": 137.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-10",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.24,
+     "detail": "1.1 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.13,
+     "detail": "PM2.5 122 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.08,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.08,
+     "detail": "32 ms vs your usual 25"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.27,
+     "detail": "75 bpm vs your usual 79"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -3.06,
+     "detail": "124 mmHg vs your usual 136"
+    }
+   ],
+   "env": {
+    "tmean": 13.1,
+    "tmin": 5.9,
+    "pm25": 122.0,
+    "temp_drop": 1.1
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.2,
+    "hrv": 25.1,
+    "bp_sys": 136.5,
+    "sleep_hours": 6.2
+   },
+   "date": "2026-12-11",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.7,
+     "detail": "140 mmHg vs your usual 136"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 91 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.91,
+     "detail": "34 ms vs your usual 25"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.17,
+     "detail": "76 bpm vs your usual 79"
+    }
+   ],
+   "env": {
+    "tmean": 13.7,
+    "tmin": 7.2,
+    "pm25": 91.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.2,
+    "hrv": 25.1,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-12-12",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.11,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.1,
+     "detail": "PM2.5 105 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.48,
+     "detail": "133 mmHg vs your usual 136"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.77,
+     "detail": "34 ms vs your usual 26"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.87,
+     "detail": "73 bpm vs your usual 79"
+    }
+   ],
+   "env": {
+    "tmean": 14.4,
+    "tmin": 7.0,
+    "pm25": 105.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 79.2,
+    "hrv": 25.9,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-12-13",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.54,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.8,
+     "detail": "141 mmHg vs your usual 136"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.16,
+     "detail": "0.8 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.12,
+     "detail": "PM2.5 116 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.11,
+     "detail": "79 bpm vs your usual 79"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.48,
+     "detail": "33 ms vs your usual 29"
+    }
+   ],
+   "env": {
+    "tmean": 13.6,
+    "tmin": 6.9,
+    "pm25": 116.0,
+    "temp_drop": 0.8
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 78.9,
+    "hrv": 29.2,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.3
+   },
+   "date": "2026-12-14",
+   "explanation": "Anil, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 3.09,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.12,
+     "detail": "143 mmHg vs your usual 136"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.74,
+     "detail": "27 ms vs your usual 32"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.68,
+     "detail": "81 bpm vs your usual 79"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.32,
+     "detail": "4.8 h vs your usual 6.4"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.12,
+     "detail": "PM2.5 116 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.09,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    }
+   ],
+   "env": {
+    "tmean": 14.4,
+    "tmin": 7.3,
+    "pm25": 116.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.2,
+   "baseline": {
+    "resting_hr": 78.7,
+    "hrv": 31.8,
+    "bp_sys": 136.0,
+    "sleep_hours": 6.4
+   },
+   "date": "2026-12-15",
+   "explanation": "Anil, your winter strain level is elevated today, mainly because of blood pressure (143 mmHg vs your usual 136); HRV (27 ms vs your usual 32). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  }
+ ],
+ "meera_52": [
+  {
+   "status": "calibrating",
+   "days_of_history": 0,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.3,
+    "tmin": 11.0,
+    "pm25": 107.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-01",
+   "explanation": "Meera, we are still learning your normal pattern (0 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 1,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 11.1,
+    "pm25": 106.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-02",
+   "explanation": "Meera, we are still learning your normal pattern (1 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 2,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.5,
+    "tmin": 10.5,
+    "pm25": 94.0,
+    "temp_drop": 0.4
+   },
+   "date": "2026-11-03",
+   "explanation": "Meera, we are still learning your normal pattern (2 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 3,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 16.2,
+    "tmin": 9.0,
+    "pm25": 120.0,
+    "temp_drop": 1.3
+   },
+   "date": "2026-11-04",
+   "explanation": "Meera, we are still learning your normal pattern (3 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 4,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 18.2,
+    "tmin": 12.1,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "date": "2026-11-05",
+   "explanation": "Meera, we are still learning your normal pattern (4 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 5,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 9.1,
+    "pm25": 113.0,
+    "temp_drop": 0.3
+   },
+   "date": "2026-11-06",
+   "explanation": "Meera, we are still learning your normal pattern (5 of 7 days so far)."
+  },
+  {
+   "status": "calibrating",
+   "days_of_history": 6,
+   "days_needed": 7,
+   "score": null,
+   "level": "Calibrating",
+   "factors": [],
+   "env": {
+    "tmean": 17.0,
+    "tmin": 9.9,
+    "pm25": 88.0,
+    "temp_drop": 0.9
+   },
+   "date": "2026-11-07",
+   "explanation": "Meera, we are still learning your normal pattern (6 of 7 days so far)."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.24,
+     "detail": "66 bpm vs your usual 65"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 123 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.08,
+     "detail": "6.8 h vs your usual 7.2"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.96,
+     "detail": "59 ms vs your usual 42"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.27,
+     "detail": "121 mmHg vs your usual 126"
+    }
+   ],
+   "env": {
+    "tmean": 18.1,
+    "tmin": 11.1,
+    "pm25": 123.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 64.8,
+    "hrv": 42.4,
+    "bp_sys": 126.0,
+    "sleep_hours": 7.2
+   },
+   "date": "2026-11-08",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 94 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.08,
+     "detail": "65 bpm vs your usual 65"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.11,
+     "detail": "46 ms vs your usual 45"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.24,
+     "detail": "125 mmHg vs your usual 126"
+    }
+   ],
+   "env": {
+    "tmean": 17.9,
+    "tmin": 9.7,
+    "pm25": 94.0,
+    "temp_drop": 0.2
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 65.0,
+    "hrv": 44.7,
+    "bp_sys": 126.0,
+    "sleep_hours": 7.2
+   },
+   "date": "2026-11-09",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.49,
+     "detail": "40 ms vs your usual 46"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 127 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.06,
+     "detail": "6.8 h vs your usual 7.1"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.83,
+     "detail": "119 mmHg vs your usual 126"
+    }
+   ],
+   "env": {
+    "tmean": 17.7,
+    "tmin": 11.0,
+    "pm25": 127.0,
+    "temp_drop": 0.2
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 64.8,
+    "hrv": 46.4,
+    "bp_sys": 126.0,
+    "sleep_hours": 7.1
+   },
+   "date": "2026-11-10",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 4.03,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 2.16,
+     "detail": "70 bpm vs your usual 65"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.32,
+     "detail": "131 mmHg vs your usual 126"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.28,
+     "detail": "5.6 h vs your usual 7.0"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.21,
+     "detail": "41 ms vs your usual 44"
+    }
+   ],
+   "env": {
+    "tmean": 17.4,
+    "tmin": 9.9,
+    "pm25": 83.0,
+    "temp_drop": 0.3
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 64.8,
+    "hrv": 44.4,
+    "bp_sys": 125.5,
+    "sleep_hours": 7.0
+   },
+   "date": "2026-11-11",
+   "explanation": "Meera, your winter strain level is elevated today, mainly because of resting heart rate (70 bpm vs your usual 65); blood pressure (131 mmHg vs your usual 126). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.26,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.96,
+     "detail": "67 bpm vs your usual 65"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 128 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.17,
+     "detail": "44 ms vs your usual 42"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.65,
+     "detail": "123 mmHg vs your usual 126"
+    }
+   ],
+   "env": {
+    "tmean": 17.8,
+    "tmin": 11.5,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 64.8,
+    "hrv": 42.4,
+    "bp_sys": 126.0,
+    "sleep_hours": 6.9
+   },
+   "date": "2026-11-12",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.96,
+     "detail": "67 bpm vs your usual 65"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.18,
+     "detail": "PM2.5 199 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.07,
+     "detail": "1.3 C drop in 24h, overnight low 9 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.71,
+     "detail": "50 ms vs your usual 43"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -2.06,
+     "detail": "116 mmHg vs your usual 126"
+    }
+   ],
+   "env": {
+    "tmean": 16.5,
+    "tmin": 9.4,
+    "pm25": 199.0,
+    "temp_drop": 1.3
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 65.0,
+    "hrv": 43.2,
+    "bp_sys": 125.5,
+    "sleep_hours": 7.0
+   },
+   "date": "2026-11-13",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.0,
+     "detail": "68 bpm vs your usual 65"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.17,
+     "detail": "PM2.5 191 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.86,
+     "detail": "54 ms vs your usual 44"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.23,
+     "detail": "118 mmHg vs your usual 125"
+    }
+   ],
+   "env": {
+    "tmean": 16.8,
+    "tmin": 10.3,
+    "pm25": 191.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 65.2,
+    "hrv": 44.1,
+    "bp_sys": 125.0,
+    "sleep_hours": 7.1
+   },
+   "date": "2026-11-14",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.03,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.18,
+     "detail": "PM2.5 196 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.13,
+     "detail": "6.5 h vs your usual 7.2"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.09,
+     "detail": "125 mmHg vs your usual 124"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.44,
+     "detail": "64 bpm vs your usual 65"
+    }
+   ],
+   "env": {
+    "tmean": 16.3,
+    "tmin": 10.3,
+    "pm25": 196.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 65.3,
+    "hrv": 45.2,
+    "bp_sys": 124.5,
+    "sleep_hours": 7.2
+   },
+   "date": "2026-11-15",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.14,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.78,
+     "detail": "67 bpm vs your usual 65"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.37,
+     "detail": "41 ms vs your usual 44"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.27,
+     "detail": "5.8 h vs your usual 7.2"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 106 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.37,
+     "detail": "123 mmHg vs your usual 124"
+    }
+   ],
+   "env": {
+    "tmean": 17.1,
+    "tmin": 10.4,
+    "pm25": 106.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 65.3,
+    "hrv": 44.4,
+    "bp_sys": 124.5,
+    "sleep_hours": 7.2
+   },
+   "date": "2026-11-16",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 3.9,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 2.02,
+     "detail": "31 ms vs your usual 43"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.97,
+     "detail": "68 bpm vs your usual 66"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.61,
+     "detail": "4.1 h vs your usual 7.2"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.12,
+     "detail": "125 mmHg vs your usual 124"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.06,
+     "detail": "0.8 C drop in 24h, overnight low 9 C"
+    }
+   ],
+   "env": {
+    "tmean": 16.3,
+    "tmin": 8.6,
+    "pm25": 111.0,
+    "temp_drop": 0.8
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 65.8,
+    "hrv": 43.2,
+    "bp_sys": 124.5,
+    "sleep_hours": 7.2
+   },
+   "date": "2026-11-17",
+   "explanation": "Meera, your winter strain level is elevated today, mainly because of HRV (31 ms vs your usual 43); resting heart rate (68 bpm vs your usual 66). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.28,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.81,
+     "detail": "69 bpm vs your usual 66"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.1,
+     "detail": "6.5 h vs your usual 7.0"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.6 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.05,
+     "detail": "PM2.5 85 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.36,
+     "detail": "46 ms vs your usual 43"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.43,
+     "detail": "123 mmHg vs your usual 125"
+    }
+   ],
+   "env": {
+    "tmean": 15.7,
+    "tmin": 7.5,
+    "pm25": 85.0,
+    "temp_drop": 0.6
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 66.5,
+    "hrv": 42.7,
+    "bp_sys": 125.0,
+    "sleep_hours": 7.0
+   },
+   "date": "2026-11-18",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.03,
+     "detail": "70 bpm vs your usual 67"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.45,
+     "detail": "48 ms vs your usual 44"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.71,
+     "detail": "117 mmHg vs your usual 124"
+    }
+   ],
+   "env": {
+    "tmean": 15.0,
+    "tmin": 9.4,
+    "pm25": 82.0,
+    "temp_drop": 0.7
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 66.6,
+    "hrv": 44.4,
+    "bp_sys": 124.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-19",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.58,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.9,
+     "detail": "39 ms vs your usual 45"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.3,
+     "detail": "68 bpm vs your usual 67"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.24,
+     "detail": "124 mmHg vs your usual 123"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 110 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 15.2,
+    "tmin": 8.1,
+    "pm25": 110.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.2,
+    "hrv": 45.5,
+    "bp_sys": 123.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-20",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.47,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.11,
+     "detail": "127 mmHg vs your usual 123"
+    },
+    {
+     "name": "HRV",
+     "contribution": 1.04,
+     "detail": "38 ms vs your usual 45"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.13,
+     "detail": "6.2 h vs your usual 6.8"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 95 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.06,
+     "detail": "0.0 C drop in 24h, overnight low 8 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.05,
+     "detail": "68 bpm vs your usual 67"
+    }
+   ],
+   "env": {
+    "tmean": 15.2,
+    "tmin": 7.6,
+    "pm25": 95.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.3,
+    "hrv": 45.5,
+    "bp_sys": 123.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-21",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.05,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.32,
+     "detail": "68 bpm vs your usual 67"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.28,
+     "detail": "124 mmHg vs your usual 123"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.25,
+     "detail": "42 ms vs your usual 44"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.08,
+     "detail": "0.5 C drop in 24h, overnight low 8 C"
+    }
+   ],
+   "env": {
+    "tmean": 14.7,
+    "tmin": 7.8,
+    "pm25": 111.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.5,
+    "hrv": 44.4,
+    "bp_sys": 123.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-22",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 124 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.12,
+     "detail": "44 ms vs your usual 43"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.68,
+     "detail": "66 bpm vs your usual 68"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.09,
+     "detail": "120 mmHg vs your usual 124"
+    }
+   ],
+   "env": {
+    "tmean": 15.8,
+    "tmin": 8.6,
+    "pm25": 124.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.6,
+    "hrv": 43.3,
+    "bp_sys": 123.5,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-23",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.64,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.2,
+     "detail": "71 bpm vs your usual 68"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.08,
+     "detail": "6.5 h vs your usual 6.9"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.21,
+     "detail": "45 ms vs your usual 43"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.49,
+     "detail": "121 mmHg vs your usual 123"
+    }
+   ],
+   "env": {
+    "tmean": 15.3,
+    "tmin": 9.0,
+    "pm25": 73.0,
+    "temp_drop": 0.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.6,
+    "hrv": 43.3,
+    "bp_sys": 123.0,
+    "sleep_hours": 6.9
+   },
+   "date": "2026-11-24",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.22,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.38,
+     "detail": "3.6 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.28,
+     "detail": "124 mmHg vs your usual 123"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.11,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 111 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.14,
+     "detail": "68 bpm vs your usual 68"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.5,
+     "detail": "47 ms vs your usual 44"
+    }
+   ],
+   "env": {
+    "tmean": 11.7,
+    "tmin": 4.8,
+    "pm25": 111.0,
+    "temp_drop": 3.6
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 68.0,
+    "hrv": 44.1,
+    "bp_sys": 123.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-25",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.16,
+     "detail": "0.0 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.12,
+     "detail": "PM2.5 137 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.09,
+     "detail": "6.6 h vs your usual 7.0"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.28,
+     "detail": "122 mmHg vs your usual 123"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.98,
+     "detail": "51 ms vs your usual 44"
+    }
+   ],
+   "env": {
+    "tmean": 12.3,
+    "tmin": 5.3,
+    "pm25": 137.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.7,
+    "hrv": 44.4,
+    "bp_sys": 123.0,
+    "sleep_hours": 7.0
+   },
+   "date": "2026-11-26",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.26,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.12,
+     "detail": "70 bpm vs your usual 68"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.83,
+     "detail": "126 mmHg vs your usual 123"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.13,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.08,
+     "detail": "44 ms vs your usual 45"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 98 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 13.6,
+    "tmin": 6.1,
+    "pm25": 98.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.7,
+    "hrv": 44.7,
+    "bp_sys": 123.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-27",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 4.33,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 1.72,
+     "detail": "34 ms vs your usual 44"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 1.41,
+     "detail": "128 mmHg vs your usual 124"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.58,
+     "detail": "69 bpm vs your usual 68"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.42,
+     "detail": "4.7 h vs your usual 6.8"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.12,
+     "detail": "0.3 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.06,
+     "detail": "PM2.5 88 ug/m3"
+    }
+   ],
+   "env": {
+    "tmean": 13.3,
+    "tmin": 6.7,
+    "pm25": 88.0,
+    "temp_drop": 0.3
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 68.0,
+    "hrv": 44.4,
+    "bp_sys": 123.5,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-11-28",
+   "explanation": "Meera, your winter strain level is elevated today, mainly because of HRV (34 ms vs your usual 44); blood pressure (128 mmHg vs your usual 124). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.14,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.9,
+     "detail": "7.5 C drop in 24h, overnight low -2 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.62,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.23,
+     "detail": "PM2.5 273 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.26,
+     "detail": "68 bpm vs your usual 68"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.31,
+     "detail": "123 mmHg vs your usual 124"
+    }
+   ],
+   "env": {
+    "tmean": 5.8,
+    "tmin": -2.1,
+    "pm25": 273.0,
+    "temp_drop": 7.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 68.2,
+    "hrv": 44.1,
+    "bp_sys": 124.0,
+    "sleep_hours": 6.5
+   },
+   "date": "2026-11-29",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 0.5,
+     "detail": "70 bpm vs your usual 68"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.49,
+     "detail": "0.6 C drop in 24h, overnight low -1 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.36,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.25,
+     "detail": "PM2.5 311 ug/m3"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -1.09,
+     "detail": "120 mmHg vs your usual 124"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.25,
+     "detail": "53 ms vs your usual 44"
+    }
+   ],
+   "env": {
+    "tmean": 5.2,
+    "tmin": -1.3,
+    "pm25": 311.0,
+    "temp_drop": 0.6
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 68.2,
+    "hrv": 44.1,
+    "bp_sys": 123.5,
+    "sleep_hours": 6.7
+   },
+   "date": "2026-11-30",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Cold",
+     "contribution": 0.3,
+     "detail": "0.0 C drop in 24h, overnight low 2 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.26,
+     "detail": "PM2.5 332 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.24,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.14,
+     "detail": "123 mmHg vs your usual 124"
+    },
+    {
+     "name": "HRV",
+     "contribution": -1.27,
+     "detail": "54 ms vs your usual 44"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.4,
+     "detail": "65 bpm vs your usual 68"
+    }
+   ],
+   "env": {
+    "tmean": 7.9,
+    "tmin": 2.1,
+    "pm25": 332.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 68.4,
+    "hrv": 44.3,
+    "bp_sys": 123.5,
+    "sleep_hours": 6.9
+   },
+   "date": "2026-12-01",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.23,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 2.46,
+     "detail": "31 ms vs your usual 45"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.56,
+     "detail": "1.5 C drop in 24h, overnight low -2 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.32,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.31,
+     "detail": "124 mmHg vs your usual 123"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.19,
+     "detail": "PM2.5 214 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.62,
+     "detail": "64 bpm vs your usual 68"
+    }
+   ],
+   "env": {
+    "tmean": 6.4,
+    "tmin": -1.8,
+    "pm25": 214.0,
+    "temp_drop": 1.5
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 68.2,
+    "hrv": 44.5,
+    "bp_sys": 123.0,
+    "sleep_hours": 7.0
+   },
+   "date": "2026-12-02",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.55,
+     "detail": "40 ms vs your usual 44"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.39,
+     "detail": "0.0 C drop in 24h, overnight low 0 C"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.13,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 129 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.09,
+     "detail": "6.6 h vs your usual 7.0"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": -0.42,
+     "detail": "122 mmHg vs your usual 124"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.22,
+     "detail": "64 bpm vs your usual 68"
+    }
+   ],
+   "env": {
+    "tmean": 9.1,
+    "tmin": 0.2,
+    "pm25": 129.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 68.0,
+    "hrv": 44.3,
+    "bp_sys": 123.5,
+    "sleep_hours": 7.0
+   },
+   "date": "2026-12-03",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.85,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.41,
+     "detail": "128 mmHg vs your usual 124"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.73,
+     "detail": "38 ms vs your usual 44"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.14,
+     "detail": "6.3 h vs your usual 7.0"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.12,
+     "detail": "PM2.5 133 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.67,
+     "detail": "62 bpm vs your usual 68"
+    }
+   ],
+   "env": {
+    "tmean": 13.4,
+    "tmin": 6.8,
+    "pm25": 133.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.7,
+    "hrv": 44.1,
+    "bp_sys": 123.5,
+    "sleep_hours": 7.0
+   },
+   "date": "2026-12-04",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.34,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.25,
+     "detail": "128 mmHg vs your usual 124"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.07,
+     "detail": "PM2.5 95 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.12,
+     "detail": "45 ms vs your usual 44"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.85,
+     "detail": "65 bpm vs your usual 68"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 9.2,
+    "pm25": 95.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.6,
+    "hrv": 44.1,
+    "bp_sys": 123.5,
+    "sleep_hours": 6.9
+   },
+   "date": "2026-12-05",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.14,
+     "detail": "124 mmHg vs your usual 124"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.11,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 125 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.08,
+     "detail": "6.6 h vs your usual 7.0"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.2,
+     "detail": "46 ms vs your usual 44"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.36,
+     "detail": "66 bpm vs your usual 68"
+    }
+   ],
+   "env": {
+    "tmean": 14.3,
+    "tmin": 6.5,
+    "pm25": 125.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.6,
+    "hrv": 44.3,
+    "bp_sys": 123.5,
+    "sleep_hours": 7.0
+   },
+   "date": "2026-12-06",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.89,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "HRV",
+     "contribution": 0.81,
+     "detail": "39 ms vs your usual 45"
+    },
+    {
+     "name": "Blood pressure",
+     "contribution": 0.42,
+     "detail": "125 mmHg vs your usual 124"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.4,
+     "detail": "4.9 h vs your usual 6.9"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.22,
+     "detail": "1.0 C drop in 24h, overnight low 5 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.09,
+     "detail": "PM2.5 110 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.11,
+     "detail": "66 bpm vs your usual 67"
+    }
+   ],
+   "env": {
+    "tmean": 13.3,
+    "tmin": 5.3,
+    "pm25": 110.0,
+    "temp_drop": 1.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 66.8,
+    "hrv": 44.5,
+    "bp_sys": 123.5,
+    "sleep_hours": 6.9
+   },
+   "date": "2026-12-07",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.83,
+     "detail": "127 mmHg vs your usual 124"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.19,
+     "detail": "0.9 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.16,
+     "detail": "43 ms vs your usual 45"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.38,
+     "detail": "61 bpm vs your usual 67"
+    }
+   ],
+   "env": {
+    "tmean": 12.4,
+    "tmin": 5.9,
+    "pm25": 73.0,
+    "temp_drop": 0.9
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 67.0,
+    "hrv": 44.5,
+    "bp_sys": 124.0,
+    "sleep_hours": 6.7
+   },
+   "date": "2026-12-08",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.38,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 2.49,
+     "detail": "133 mmHg vs your usual 124"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.11,
+     "detail": "0.0 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.07,
+     "detail": "45 ms vs your usual 44"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.21,
+     "detail": "62 bpm vs your usual 66"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 6.5,
+    "pm25": 81.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 66.2,
+    "hrv": 44.3,
+    "bp_sys": 124.0,
+    "sleep_hours": 6.9
+   },
+   "date": "2026-12-09",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.39,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.86,
+     "detail": "128 mmHg vs your usual 124"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 128 ug/m3"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.1,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.09,
+     "detail": "6.4 h vs your usual 6.8"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.26,
+     "detail": "47 ms vs your usual 44"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.54,
+     "detail": "63 bpm vs your usual 66"
+    }
+   ],
+   "env": {
+    "tmean": 14.2,
+    "tmin": 6.8,
+    "pm25": 128.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 65.5,
+    "hrv": 44.3,
+    "bp_sys": 124.5,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-10",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 4.87,
+   "level": "Elevated",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 3.06,
+     "detail": "138 mmHg vs your usual 126"
+    },
+    {
+     "name": "HRV",
+     "contribution": 1.76,
+     "detail": "33 ms vs your usual 44"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.2,
+     "detail": "1.1 C drop in 24h, overnight low 6 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.11,
+     "detail": "PM2.5 122 ug/m3"
+    },
+    {
+     "name": "Cold + smog together",
+     "contribution": 0.06,
+     "detail": "cold air and smog on the same day"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.31,
+     "detail": "64 bpm vs your usual 65"
+    }
+   ],
+   "env": {
+    "tmean": 13.1,
+    "tmin": 5.9,
+    "pm25": 122.0,
+    "temp_drop": 1.1
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 64.8,
+    "hrv": 44.3,
+    "bp_sys": 125.5,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-11",
+   "explanation": "Meera, your winter strain level is elevated today, mainly because of blood pressure (138 mmHg vs your usual 126); HRV (33 ms vs your usual 44). You may want to take it easy outdoors this morning. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 2.94,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 2.49,
+     "detail": "135 mmHg vs your usual 126"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.25,
+     "detail": "5.6 h vs your usual 6.8"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.21,
+     "detail": "42 ms vs your usual 44"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.08,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.06,
+     "detail": "PM2.5 91 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.17,
+     "detail": "64 bpm vs your usual 64"
+    }
+   ],
+   "env": {
+    "tmean": 13.7,
+    "tmin": 7.2,
+    "pm25": 91.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 64.4,
+    "hrv": 43.7,
+    "bp_sys": 126.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-12",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.0,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 0.98,
+     "detail": "130 mmHg vs your usual 126"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.09,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.08,
+     "detail": "PM2.5 105 ug/m3"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.19,
+     "detail": "45 ms vs your usual 44"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -1.08,
+     "detail": "61 bpm vs your usual 64"
+    }
+   ],
+   "env": {
+    "tmean": 14.4,
+    "tmin": 7.0,
+    "pm25": 105.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 64.2,
+    "hrv": 43.7,
+    "bp_sys": 126.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-13",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 1.35,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Blood pressure",
+     "contribution": 1.46,
+     "detail": "135 mmHg vs your usual 128"
+    },
+    {
+     "name": "HRV",
+     "contribution": 0.31,
+     "detail": "42 ms vs your usual 44"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.14,
+     "detail": "0.8 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.1,
+     "detail": "PM2.5 116 ug/m3"
+    },
+    {
+     "name": "Resting heart rate",
+     "contribution": -0.7,
+     "detail": "62 bpm vs your usual 64"
+    }
+   ],
+   "env": {
+    "tmean": 13.6,
+    "tmin": 6.9,
+    "pm25": 116.0,
+    "temp_drop": 0.8
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 64.0,
+    "hrv": 44.0,
+    "bp_sys": 127.5,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-14",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  },
+  {
+   "status": "ok",
+   "score": 0.92,
+   "level": "Normal",
+   "factors": [
+    {
+     "name": "Resting heart rate",
+     "contribution": 1.45,
+     "detail": "68 bpm vs your usual 64"
+    },
+    {
+     "name": "Smog (PM2.5)",
+     "contribution": 0.1,
+     "detail": "PM2.5 116 ug/m3"
+    },
+    {
+     "name": "Short sleep",
+     "contribution": 0.07,
+     "detail": "6.4 h vs your usual 6.8"
+    },
+    {
+     "name": "Cold",
+     "contribution": 0.07,
+     "detail": "0.0 C drop in 24h, overnight low 7 C"
+    },
+    {
+     "name": "HRV",
+     "contribution": -0.8,
+     "detail": "48 ms vs your usual 42"
+    }
+   ],
+   "env": {
+    "tmean": 14.4,
+    "tmin": 7.3,
+    "pm25": 116.0,
+    "temp_drop": 0.0
+   },
+   "vulnerability": 1.0,
+   "baseline": {
+    "resting_hr": 63.6,
+    "hrv": 42.4,
+    "bp_sys": 128.0,
+    "sleep_hours": 6.8
+   },
+   "date": "2026-12-15",
+   "explanation": "Meera, your readings look close to your usual pattern today. This is wellness information, not medical advice."
+  }
+ ]
+}
