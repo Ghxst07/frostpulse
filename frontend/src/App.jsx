@@ -31,8 +31,9 @@ async function getHistory(userId, useMock) {
   const res = await fetch(`${API_URL}/history/${userId}?days=45`);
   if (!res.ok) throw new Error(`The API returned ${res.status}`);
   const data = await res.json();
-  const list = data.days ?? data; // the API wraps the list as { user_id, days: [...] }
-  if (!list.length) throw new Error("No scores yet for this person");
+  // the API returns { user_id, days: 45, count: 45, history: [...] }
+  const list = Array.isArray(data) ? data : data.history;
+  if (!Array.isArray(list) || !list.length) throw new Error("No scores yet for this person");
   return list;
 }
 
@@ -65,7 +66,7 @@ function ScoreTooltip({ active, payload, label }) {
       <div>
         {row.score == null
           ? "Still learning your normal pattern"
-          : `${row.level}, score ${row.score.toFixed(1)}/10`}
+          : `${row.level}, score ${row.score.toFixed(1)}`}
       </div>
     </div>
   );
@@ -127,7 +128,11 @@ export default function App() {
     setPlaying(false);
     getHistory(userId, useMock)
       .then((data) => {if (cancelled) return; setDays(data); setDayIndex((i) => (i === 0 ? data.length - 1 : Math.min(i, data.length - 1)));})
-      .catch((e) => !cancelled && setError(e.message))
+      .catch((e) => {
+        if (cancelled) return;
+        setError(e.message);
+        setDays([]); // don't keep showing the previous person's data
+      })
       .finally(() => !cancelled && setLoading(false));
     return () => {
       cancelled = true;
@@ -195,7 +200,7 @@ export default function App() {
               ? ""
               : isLearning
               ? `${learned} of ${needed} days learned`
-              : `Score ${latest.score.toFixed(1)}/10`}
+              : `Score ${latest.score.toFixed(1)}`}
           </span>
         </div>
       </header>
