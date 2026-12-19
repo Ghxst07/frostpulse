@@ -336,6 +336,7 @@ def to_dynamodb(value):
     )
 
 
+
 # -----------------------------------------
 # 8. High-level SNS alert
 # -----------------------------------------
@@ -343,6 +344,7 @@ def to_dynamodb(value):
 def send_alert(user_id, date, result):
 
     if not SNS_TOPIC_ARN:
+        print("alert skipped: SNS_TOPIC_ARN not set")
         return False
 
     if result["status"] != "ok":
@@ -377,6 +379,7 @@ def send_alert(user_id, date, result):
         if error.response["Error"]["Code"] == (
             "ConditionalCheckFailedException"
         ):
+            print("alert skipped: already claimed for", user_id, date)
             return False
 
         raise
