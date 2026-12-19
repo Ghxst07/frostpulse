@@ -13,7 +13,7 @@ import {
   ReferenceLine,
   ReferenceArea,
 } from "recharts";
-import timelines from "./mock/risk_timelines 2.json";
+import timelines from "./mock/risk_timelines2.json";
 import "./App.css";
 
 
@@ -35,6 +35,17 @@ async function getHistory(userId, useMock) {
   const list = Array.isArray(data) ? data : data.history;
   if (!Array.isArray(list) || !list.length) throw new Error("No scores yet for this person");
   return list;
+}
+
+async function getLatest(userId, useMock) {
+  if (useMock) {
+    const days = timelines[userId];
+    if (!days) throw new Error(`No sample data for ${userId}`);
+    return days[days.length - 1];
+  }
+  const res = await fetch(`${API_URL}/risk/${userId}`);
+  if (!res.ok) throw new Error(`The API returned ${res.status}`);
+  return res.json(); 
 }
 
 const USER_IDS = ["riya_25", "suresh_60", "anil_45", "meera_52"];
@@ -138,6 +149,33 @@ export default function App() {
       cancelled = true;
     };
   }, [userId, useMock]);
+
+  // Live mode: check the small /risk route every 30 s and reload the history only if something changed
+  useEffect(() => {
+    if (useMock || !days.length) return;
+    let stale = false;
+    const id = setInterval(async () => {
+      if (document.hidden) return;
+      try {
+        const newest = await getLatest(userId, false);
+        const last = days[days.length - 1];
+        if (stale) return;
+        if (newest.date !== last.date || newest.updated_at !== last.updated_at) {
+          const fresh = await getHistory(userId, false);
+          if (stale) return;
+          setDays(fresh);
+          // if you were looking at the latest day, follow the new latest day
+          setDayIndex((i) => (i >= days.length - 1 ? fresh.length - 1 : i));
+        }
+      } catch {
+        /* ignore and try again on the next tick */
+      }
+    }, 30000);
+    return () => {
+      stale = true;
+      clearInterval(id);
+    };
+  }, [userId, useMock, days]);
 
   // Flatten the data for the charts. score stays null while calibrating (no crash).
   const rows = useMemo(
