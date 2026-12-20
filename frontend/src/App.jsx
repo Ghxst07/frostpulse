@@ -20,18 +20,67 @@ import "./App.css";
 const API_URL = (import.meta.env.VITE_API_URL ?? "").replace(/\/$/, "");
 const MOCK_DEFAULT = import.meta.env.VITE_USE_MOCK === "true" || !API_URL;
 
+const USER_IDS = ["riya_25", "suresh_60", "anil_45", "meera_52"];
+
+
+/* ---------- auth helpers ---------- */
+const SESSION_KEY = "winter_session"; // { token, user_id }
+const loadSession = () => {
+  try { return JSON.parse(localStorage.getItem(SESSION_KEY)); } catch { return null; }
+};
+const authHeaders = () => {
+  const s = loadSession();
+  return s?.token ? { Authorization: `Bearer ${s.token}` } : {};
+};
+
+// Sample-mode "backend": demo users + signups kept in localStorage
+function mockAuth(path, body) {
+  const users = JSON.parse(localStorage.getItem("mock_users") || "{}");
+  const demo = Object.fromEntries(USER_IDS.map((id) => [id, "demo123"]));
+  if (path === "/auth/signup") {
+    if (users[body.user_id] || demo[body.user_id]) throw new Error("That username is already taken");
+    users[body.user_id] = body.password;
+    localStorage.setItem("mock_users", JSON.stringify(users));
+    return { token: "mock-token", user_id: body.user_id };
+  }
+  const pw = users[body.user_id] ?? demo[body.user_id];
+  if (pw === undefined || pw !== body.password) throw new Error("Wrong username or password");
+  return { token: "mock-token", user_id: body.user_id };
+}
+
+// path is "/auth/signup" or "/auth/login"
+async function authRequest(path, body, useMock) {
+  if (useMock) return mockAuth(path, body);
+  const res = await fetch(`${API_URL}${path}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.message || data.error || `The API returned ${res.status}`);
+  return data; // expected: { token, user_id }
+}
+
+// GET with the login token attached
+async function apiGet(path) {
+  const res = await fetch(`${API_URL}${path}`, { headers: authHeaders() });
+  if (res.status === 401) {
+    const e = new Error("Your session expired. Please log in again.");
+    e.status = 401;
+    throw e;
+  }
+  if (!res.ok) throw new Error(`The API returned ${res.status}`);
+  return res.json();
+}
+
 async function getHistory(userId, useMock) {
-  // --- sample data (safety net for the demo) ---
   if (useMock) {
-    const days = timelines[userId];
+    // new signups have no sample data, so show the first demo timeline
+    const days = timelines[userId] ?? timelines[USER_IDS[0]];
     if (!days) throw new Error(`No sample data for ${userId}`);
     return days;
   }
-  // --- real API: GET /history/{user_id}?days=45 ---
-  const res = await fetch(`${API_URL}/history/${userId}?days=45`);
-  if (!res.ok) throw new Error(`The API returned ${res.status}`);
-  const data = await res.json();
-  // the API returns { user_id, days: 45, count: 45, history: [...] }
+  const data = await apiGet(`/history/${userId}?days=45`);
   const list = Array.isArray(data) ? data : data.history;
   if (!Array.isArray(list) || !list.length) throw new Error("No scores yet for this person");
   return list;
@@ -39,16 +88,12 @@ async function getHistory(userId, useMock) {
 
 async function getLatest(userId, useMock) {
   if (useMock) {
-    const days = timelines[userId];
+    const days = timelines[userId] ?? timelines[USER_IDS[0]];
     if (!days) throw new Error(`No sample data for ${userId}`);
     return days[days.length - 1];
   }
-  const res = await fetch(`${API_URL}/risk/${userId}`);
-  if (!res.ok) throw new Error(`The API returned ${res.status}`);
-  return res.json(); 
+  return apiGet(`/risk/${userId}`);
 }
-
-const USER_IDS = ["riya_25", "suresh_60", "anil_45", "meera_52"];
 
 const THRESHOLDS = { elevated: 3, high: 6 };
 
@@ -118,13 +163,66 @@ function Factors({ factors, level }) {
   );
 }
 
+function AuthPage({ onAuth }) {
+  const [mode, setMode] = useState("login");
+  const [name, setName] = useState("");
+  const [age, setAge] = useState("");
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
+  const signup = mode === "signup";
+
+  async function submit(e) {
+    e.preventDefault();
+    setError("");
+    setBusy(true);
+    try {
+      // username convention matches the data: "riya_25" = name_age
+      const user_id = signup ? `${name.trim().toLowerCase()}_${age}` : username.trim().toLowerCase();
+      const body = signup ? { user_id, name: name.trim(), age: Number(age), password } : { user_id, password };
+      const data = await authRequest(signup ? "/auth/signup" : "/auth/login", body, MOCK_DEFAULT);
+      onAuth({ token: data.token, user_id: data.user_id ?? user_id });
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="app auth">
+      <h1>Frost Pulse</h1>
+      <p className="hint">{signup ? "Create your account" : "Log in to see your risk"}</p>
+      <form className="auth-form" onSubmit={submit}>
+        {signup ? (
+          <>
+            <label>Name<input value={name} onChange={(e) => setName(e.target.value)} required /></label>
+            <label>Age<input type="number" min="1" max="120" value={age} onChange={(e) => setAge(e.target.value)} required /></label>
+          </>
+        ) : (
+          <label>Username<input value={username} onChange={(e) => setUsername(e.target.value)} required /></label>
+        )}
+        <label>Password<input type="password" minLength={6} value={password} onChange={(e) => setPassword(e.target.value)} required /></label>
+        {error && <p className="error" role="alert">{error}</p>}
+        <button type="submit" className="person active" disabled={busy}>
+          {busy ? "Please wait…" : signup ? "Sign up" : "Log in"}
+        </button>
+      </form>
+      <button type="button" className="link" onClick={() => { setError(""); setMode(signup ? "login" : "signup"); }}>
+        {signup ? "Already have an account? Log in" : "New here? Sign up"}
+      </button>
+      {MOCK_DEFAULT && !signup && <p className="foot">Sample mode: try riya_25 / demo123</p>}
+    </div>
+  );
+}
 /* ------------------------------------------------------------------ */
 /* 4. The page                                                         */
 /* ------------------------------------------------------------------ */
 const DISCLAIMER = "This is wellness information, not medical advice.";
 
-export default function App() {
-  const [userId, setUserId] = useState(USER_IDS[0]);
+function Dashboard({ session, onLogout }) {
+  const userId = session.user_id;
   const [days, setDays] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -141,8 +239,9 @@ export default function App() {
       .then((data) => {if (cancelled) return; setDays(data); setDayIndex((i) => (i === 0 ? data.length - 1 : Math.min(i, data.length - 1)));})
       .catch((e) => {
         if (cancelled) return;
+        if (e.status === 401) return onLogout();
         setError(e.message);
-        setDays([]); // don't keep showing the previous person's data
+        setDays([]);
       })
       .finally(() => !cancelled && setLoading(false));
     return () => {
@@ -244,25 +343,17 @@ export default function App() {
       </header>
 
       {/* ---------- Person switcher ---------- */}
-      <nav className="people" aria-label="Choose a person">
-        {USER_IDS.map((id) => (
-          <button
-            key={id}
-            type="button"
-            className={id === userId ? "person active" : "person"}
-            aria-pressed={id === userId}
-            onClick={() => setUserId(id)}
-          >
-            {nameFromId(id)}
-          </button>
-        ))}
+      <nav className="people" aria-label="Account">
         <button
           type="button"
-          className="person source"
+          className="person"
           aria-pressed={useMock}
           onClick={() => setUseMock((m) => !m)}
         >
           Data: {useMock ? "sample" : "live"}
+        </button>
+        <button type="button" className="person source" onClick={onLogout}>
+          Log out
         </button>
       </nav>
 
@@ -453,4 +544,19 @@ export default function App() {
       )}
     </div>
   );
+}
+
+export default function App() {
+  const [session, setSession] = useState(loadSession);
+
+  function handleAuth(s) {
+    localStorage.setItem(SESSION_KEY, JSON.stringify(s));
+    setSession(s);
+  }
+  function logout() {
+    localStorage.removeItem(SESSION_KEY);
+    setSession(null);
+  }
+
+  return session ? <Dashboard session={session} onLogout={logout} /> : <AuthPage onAuth={handleAuth} />;
 }

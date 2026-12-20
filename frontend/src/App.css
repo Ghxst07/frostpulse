@@ -215,7 +215,43 @@
 .source {
   margin-left: auto;
 }
-
+/* ---------- Login / signup ---------- */
+.auth {
+  max-width: 380px;
+  padding-top: 80px;
+}
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 20px 0 16px;
+}
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.auth-form input {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+}
+.auth-form button {
+  padding: 10px 14px;
+}
+.link {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: var(--focus);
+  text-decoration: underline;
+}
 
 @media (max-width: 640px) {
   .app {
