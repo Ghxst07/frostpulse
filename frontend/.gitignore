@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 
 .env
+seed.py
+venv

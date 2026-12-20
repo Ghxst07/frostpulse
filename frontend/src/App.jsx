@@ -22,11 +22,35 @@ const MOCK_DEFAULT = import.meta.env.VITE_USE_MOCK === "true" || !API_URL;
 
 const USER_IDS = ["riya_25", "suresh_60", "anil_45", "meera_52"];
 
+const AUTH_URLS = {
+  login: import.meta.env.VITE_LOGIN_URL || `${API_URL}/auth/login`,
+  signup: import.meta.env.VITE_SIGNUP_URL || `${API_URL}/auth/signup`,
+};
+
+const makeUserId = (name, age) => {
+  const base = name.trim().toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "") || "user";
+  return `${base}_${age}`.slice(0, 50);
+};
+
+// True if the login token has passed its expiry time (tokens last 24 hours)
+const tokenExpired = (token) => {
+  try {
+    const part = token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/");
+    const { exp } = JSON.parse(atob(part));
+    return typeof exp === "number" && exp * 1000 < Date.now();
+  } catch {
+    return false; // not a readable token (for example the sample-mode one): let the API decide
+  }
+};
+
 
 /* ---------- auth helpers ---------- */
 const SESSION_KEY = "winter_session"; // { token, user_id }
 const loadSession = () => {
-  try { return JSON.parse(localStorage.getItem(SESSION_KEY)); } catch { return null; }
+  try {
+    const s = JSON.parse(localStorage.getItem(SESSION_KEY));
+    return s?.token && !tokenExpired(s.token) ? s : null; // an expired token means: show the login page
+  } catch { return null; }
 };
 const authHeaders = () => {
   const s = loadSession();
@@ -48,28 +72,43 @@ function mockAuth(path, body) {
   return { token: "mock-token", user_id: body.user_id };
 }
 
-// path is "/auth/signup" or "/auth/login"
-async function authRequest(path, body, useMock) {
-  if (useMock) return mockAuth(path, body);
-  const res = await fetch(`${API_URL}${path}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-  });
+// kind is "login" or "signup"
+async function authRequest(kind, body, useMock) {
+  if (useMock) return mockAuth(kind === "signup" ? "/auth/signup" : "/auth/login", body);
+  let res;
+  try {
+    res = await fetch(AUTH_URLS[kind], {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+  } catch {
+    throw new Error("Cannot reach the server. Check your connection and try again.");
+  }
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.message || data.error || `The API returned ${res.status}`);
-  return data; // expected: { token, user_id }
+  if (res.status === 404) throw new Error(`The ${kind} service was not found at ${AUTH_URLS[kind]}. Ask the backend team for the right URL.`);
+  if (!res.ok) throw new Error(data.message || data.error || `The server returned ${res.status}`);
+  if (!data.token) throw new Error("The server did not send a login token");
+  return data; // { token, user_id }
 }
 
 // GET with the login token attached
 async function apiGet(path) {
-  const res = await fetch(`${API_URL}${path}`, { headers: authHeaders() });
+  let res;
+  try {
+    res = await fetch(`${API_URL}${path}`, { headers: authHeaders() });
+  } catch {
+    throw new Error("Cannot reach the API. Check your connection.");
+  }
   if (res.status === 401) {
     const e = new Error("Your session expired. Please log in again.");
     e.status = 401;
     throw e;
   }
-  if (!res.ok) throw new Error(`The API returned ${res.status}`);
+  if (!res.ok) {
+    const data = await res.json().catch(() => ({}));
+    throw new Error(data.message || data.error || `The API returned ${res.status}`);
+  }
   return res.json();
 }
 
@@ -105,8 +144,9 @@ const LEVELS = {
 };
 const levelOf = (name) => LEVELS[name] ?? LEVELS.Calibrating;
 
-const nameFromId = (id) => id.split("_")[0].replace(/^./, (c) => c.toUpperCase());
-const ageFromId = (id) => id.split("_")[1];
+const nameFromId = (id) =>
+  id.replace(/_\d+$/, "").split("_").map((w) => w.replace(/^./, (c) => c.toUpperCase())).join(" ");
+const ageFromId = (id) => id.match(/_(\d+)$/)?.[1] ?? "";
 
 function formatDay(iso) {
   const [y, m, d] = iso.split("-").map(Number);
@@ -170,19 +210,32 @@ function AuthPage({ onAuth }) {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
+  const [info, setInfo] = useState("");
   const [busy, setBusy] = useState(false);
   const signup = mode === "signup";
 
   async function submit(e) {
     e.preventDefault();
     setError("");
+    setInfo("");
     setBusy(true);
     try {
-      // username convention matches the data: "riya_25" = name_age
-      const user_id = signup ? `${name.trim().toLowerCase()}_${age}` : username.trim().toLowerCase();
-      const body = signup ? { user_id, name: name.trim(), age: Number(age), password } : { user_id, password };
-      const data = await authRequest(signup ? "/auth/signup" : "/auth/login", body, MOCK_DEFAULT);
-      onAuth({ token: data.token, user_id: data.user_id ?? user_id });
+      if (signup) {
+        // username convention matches the data: "riya_25" = name_age
+        const user_id = makeUserId(name, age);
+        await authRequest("signup", { user_id, name: name.trim(), age: Number(age), password }, MOCK_DEFAULT);
+        // account created: go to the login page with the username filled in
+        setMode("login");
+        setUsername(user_id);
+        setPassword("");
+        setName("");
+        setAge("");
+        setInfo(`Account created. Your username is ${user_id}. Log in to continue.`);
+      } else {
+        const user_id = username.trim().toLowerCase();
+        const data = await authRequest("login", { user_id, password }, MOCK_DEFAULT);
+        onAuth({ token: data.token, user_id: data.user_id ?? user_id });
+      }
     } catch (err) {
       setError(err.message);
     } finally {
@@ -195,21 +248,26 @@ function AuthPage({ onAuth }) {
       <h1>Frost Pulse</h1>
       <p className="hint">{signup ? "Create your account" : "Log in to see your risk"}</p>
       <form className="auth-form" onSubmit={submit}>
+        {info && <p className="success" role="status">{info}</p>}
         {signup ? (
           <>
             <label>Name<input value={name} onChange={(e) => setName(e.target.value)} required /></label>
-            <label>Age<input type="number" min="1" max="120" value={age} onChange={(e) => setAge(e.target.value)} required /></label>
+            <label>Age<input type="number" min="18" max="120" step="1" value={age} onChange={(e) => setAge(e.target.value)} required /></label>
           </>
         ) : (
           <label>Username<input value={username} onChange={(e) => setUsername(e.target.value)} required /></label>
         )}
-        <label>Password<input type="password" minLength={6} value={password} onChange={(e) => setPassword(e.target.value)} required /></label>
+        {signup && name.trim() && age && (
+          <p className="hint">Your username will be <strong>{makeUserId(name, age)}</strong>. You will need it to log in.</p>
+        )}
+        <label>Password<input type="password" minLength={signup ? 8 : undefined} maxLength={72} value={password} onChange={(e) => setPassword(e.target.value)} required /></label>
+        {signup && <p className="hint">At least 8 characters.</p>}
         {error && <p className="error" role="alert">{error}</p>}
         <button type="submit" className="person active" disabled={busy}>
           {busy ? "Please wait…" : signup ? "Sign up" : "Log in"}
         </button>
       </form>
-      <button type="button" className="link" onClick={() => { setError(""); setMode(signup ? "login" : "signup"); }}>
+      <button type="button" className="link" onClick={() => { setError(""); setInfo(""); setMode(signup ? "login" : "signup"); }}>
         {signup ? "Already have an account? Log in" : "New here? Sign up"}
       </button>
       {MOCK_DEFAULT && !signup && <p className="foot">Sample mode: try riya_25 / demo123</p>}
@@ -266,8 +324,9 @@ function Dashboard({ session, onLogout }) {
           // if you were looking at the latest day, follow the new latest day
           setDayIndex((i) => (i >= days.length - 1 ? fresh.length - 1 : i));
         }
-      } catch {
-        /* ignore and try again on the next tick */
+      } catch(e) {
+        if (e.status === 401) onLogout(); // the 24-hour login ran out
+        /* any other error: ignore and try again on the next tick */
       }
     }, 30000);
     return () => {
@@ -342,7 +401,6 @@ function Dashboard({ session, onLogout }) {
         </div>
       </header>
 
-      {/* ---------- Person switcher ---------- */}
       <nav className="people" aria-label="Account">
         <button
           type="button"
