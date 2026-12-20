@@ -59,7 +59,7 @@ def test_profile_check_catches_missing_profile():
     buggy = FakeTable(single={("suresh_60", "2026-12-01"): {"vulnerability": Decimal("1.0")},
                               ("anil_45", "2026-12-01"): {"vulnerability": Decimal("1.0")}})
     res = pc.check_profile_fix(buggy)
-    assert set(statuses(res).values()) == {pc.FAIL} and "PROFILES" in res[0][2]
+    assert set(statuses(res).values()) == {pc.FAIL} and all("without the user profile" in item[2] for item in res)
 
 
 class FakeLambda:

@@ -84,7 +84,7 @@ def test_check_sync_finds_and_compares_copies():
             (canon / n).write_text("x = 1\n")
         lam = root / "backend" / "lambdas" / "score"
         lam.mkdir(parents=True)
-        (lam / "scorer.py").write_text("x = 1  \r\n")        # same after normalising whitespace/CRLF
+        (lam / "scorer.py").write_bytes(b"x = 1  \r\n")       # same after normalising whitespace/CRLF
         (lam / "prompts.py").write_text("x = 2\n")           # different
         (root / ".venv").mkdir()
         (root / ".venv" / "scorer.py").write_text("ignored")  # must be skipped

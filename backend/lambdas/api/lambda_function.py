@@ -7,6 +7,13 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from boto3.dynamodb.conditions import Key
 
+from auth_utils import authenticate_request
+
+
+# ==================================================
+# CONFIGURATION
+# ==================================================
+
 dynamodb = boto3.resource("dynamodb")
 
 table = dynamodb.Table(
@@ -16,16 +23,25 @@ table = dynamodb.Table(
 IST = ZoneInfo("Asia/Kolkata")
 
 
+# ==================================================
+# API RESPONSE
+# ==================================================
+
 def response(status, data):
 
     return {
         "statusCode": status,
         "headers": {
-            "Content-Type": "application/json"
+            "Content-Type": "application/json",
+            "Cache-Control": "no-store"
         },
         "body": json.dumps(data, default=float)
     }
 
+
+# ==================================================
+# FETCH LATEST SCORE
+# ==================================================
 
 def latest_item(user_id):
 
@@ -42,6 +58,10 @@ def latest_item(user_id):
     return items[0] if items else None
 
 
+# ==================================================
+# GET LATEST RISK
+# ==================================================
+
 def get_latest_risk(user_id):
 
     item = latest_item(user_id)
@@ -53,6 +73,10 @@ def get_latest_risk(user_id):
 
     return response(200, item)
 
+
+# ==================================================
+# GET HISTORICAL RISK SCORES
+# ==================================================
 
 def get_history(user_id, days, end=None):
 
@@ -114,6 +138,10 @@ def get_history(user_id, days, end=None):
     })
 
 
+# ==================================================
+# MAIN LAMBDA HANDLER
+# ==================================================
+
 def lambda_handler(event, context):
 
     try:
@@ -129,10 +157,28 @@ def lambda_handler(event, context):
             .get("method", "GET")
         )
 
+        # Validate HTTP method
+
         if method != "GET":
             return response(405, {
                 "error": "Method not allowed"
             })
+
+
+        # Verify JWT authentication
+
+        auth = authenticate_request(event)
+
+        if auth is None:
+            return response(401, {
+                "message": (
+                    "Invalid or expired session. "
+                    "Please log in again."
+                )
+            })
+
+
+        # Extract path and query parameters
 
         path_params = (
             event.get("pathParameters") or {}
@@ -149,9 +195,25 @@ def lambda_handler(event, context):
                 "error": "user_id is required"
             })
 
+
+        # Verify ownership of requested data
+
+        if auth["user_id"] != user_id:
+            return response(403, {
+                "message": (
+                    "You cannot access another user's data"
+                )
+            })
+
+
+        # GET /risk/{user_id}
+
         if path.startswith("/risk/"):
 
             return get_latest_risk(user_id)
+
+
+        # GET /history/{user_id}
 
         if path.startswith("/history/"):
 
@@ -171,15 +233,20 @@ def lambda_handler(event, context):
                 query_params.get("end")
             )
 
+
+        # Unknown route
+
         return response(404, {
             "error": "Route not found"
         })
+
 
     except ValueError:
 
         return response(400, {
             "error": "Invalid query parameters"
         })
+
 
     except Exception as error:
 
